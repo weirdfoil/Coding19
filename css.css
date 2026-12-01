@@ -60,7 +60,7 @@ body {
   display: block;
 }
 
-.nav-links {
+.nav-links{
   display: flex;
   align-items: center;
   gap: 2rem;
@@ -81,25 +81,9 @@ body {
   margin: 0 auto;
 }
 
-.cloud-blob {
-  width: 100%;
-  max-width: 440px;
-  height: auto;
-  display: block;
-  margin: 0 auto;
-}
-
 .hero-content {
   position: relative;
   padding-top: 2rem;
-}
-
-.starburst {
-  width: 85px;
-  height: 85px;
-  position: absolute;
-  top: -3.5rem;
-  right: 2rem;
 }
 
 .hero-content h1 {
@@ -107,7 +91,7 @@ body {
   margin-bottom: 1.25rem;
 }
 
-.hero-content p {
+.hero-content p{
   font-size: 0.95rem;
   max-width: 340px;
   margin-bottom: 1.75rem;
@@ -117,6 +101,8 @@ body {
   width: 400px;
   height: auto;
 }
+
+/*---------------------------------------*/
 
 .social-bar {
   gap: 0.5rem;
