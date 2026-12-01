@@ -294,24 +294,6 @@ h2, h3, blockquote {
   padding-top: 40px;
 }
 
-/* Cream 6-petal flower behind the cat */
-.cat-flower-bg {
-  position: absolute;
-  width: 340px;
-  height: 340px;
-  top: 52%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  z-index: 1;
-  background-image:
-    radial-gradient(circle at 50% 22%, #F8EEE8 22%, transparent 23%),
-    radial-gradient(circle at 50% 78%, #F8EEE8 22%, transparent 23%),
-    radial-gradient(circle at 24% 36%, #F8EEE8 22%, transparent 23%),
-    radial-gradient(circle at 76% 36%, #F8EEE8 22%, transparent 23%),
-    radial-gradient(circle at 24% 64%, #F8EEE8 22%, transparent 23%),
-    radial-gradient(circle at 76% 64%, #F8EEE8 22%, transparent 23%);
-}
-
 .cat-img {
   position: relative;
   z-index: 2;
@@ -364,7 +346,7 @@ h2, h3, blockquote {
 
 .comments-hi h2{
   text-align: center;
-  font-size: clamp(2.1rem, 4vw, 2.9rem);
+  font-size: 50px;
   font-weight: 700;
   margin-bottom: 52px;
 }
