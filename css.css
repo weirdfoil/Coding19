@@ -186,3 +186,271 @@ body {
   font-weight: 700;
 }
 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: #111111;
+  background-color: #F8EEE8;
+  line-height: 1.5;
+}
+
+h2, h3, blockquote {
+  font-family: Georgia, 'Times New Roman', serif;
+  letter-spacing: -0.02em;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* =========================================
+   1. OUR CORE BELIEFS
+========================================= */
+.beliefs-section {
+  background-color: #F8EEE8;
+  padding: 80px 0 96px;
+  text-align: center;
+}
+
+.beliefs-section h2 {
+  font-size: clamp(2.2rem, 4vw, 3rem);
+  font-weight: 700;
+  margin-bottom: 56px;
+}
+
+.beliefs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.belief-card {
+  position: relative;
+  background-color: #FCF9F7;
+  border-radius: 16px;
+  padding: 44px 28px 36px;
+  margin-top: 24px;
+}
+
+/* Green scalloped badge sitting on the top edge */
+.badge-flower {
+  position: absolute;
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #24C981;
+  border: 3px dashed #24C981;
+  color: #111111;
+  font-family: Georgia, serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 3px #24C981;
+}
+
+.belief-card h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.belief-card p {
+  font-size: 0.78rem;
+  color: #444444;
+  line-height: 1.55;
+  max-width: 260px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   2. SPLIT BANNER (CARE FOR EVERY STAGE)
+========================================= */
+.split-banner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #FFFFFF;
+  min-height: 480px;
+}
+
+.split-left {
+  position: relative;
+  background-color: #5588FF;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  padding-top: 40px;
+}
+
+/* Cream 6-petal flower behind the cat */
+.cat-flower-bg {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  top: 52%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  background-image:
+    radial-gradient(circle at 50% 22%, #F8EEE8 22%, transparent 23%),
+    radial-gradient(circle at 50% 78%, #F8EEE8 22%, transparent 23%),
+    radial-gradient(circle at 24% 36%, #F8EEE8 22%, transparent 23%),
+    radial-gradient(circle at 76% 36%, #F8EEE8 22%, transparent 23%),
+    radial-gradient(circle at 24% 64%, #F8EEE8 22%, transparent 23%),
+    radial-gradient(circle at 76% 64%, #F8EEE8 22%, transparent 23%);
+}
+
+.cat-img {
+  position: relative;
+  z-index: 2;
+  max-height: 360px;
+  width: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.split-right {
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 40px;
+}
+
+.split-right h2 {
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.08;
+  margin-bottom: 36px;
+}
+
+.care-icon {
+  width: 44px;
+  height: 44px;
+  object-fit: contain;
+  margin-bottom: 14px;
+}
+
+.split-right p {
+  font-size: 0.78rem;
+  color: #333333;
+  max-width: 310px;
+  margin-bottom: 22px;
+}
+
+.pill-btn {
+  display: inline-block;
+  background-color: #080808;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 0.75rem;
+  padding: 10px 22px;
+  border-radius: 999px;
+  transition: opacity 0.2s ease;
+}
+
+.pill-btn:hover {
+  opacity: 0.85;
+}
+
+/* =========================================
+   3. WORDS FROM OUR COMMUNITY
+========================================= */
+.testimonials-section {
+  background-color: #080808;
+  color: #FFFFFF;
+  padding: 84px 0 96px;
+}
+
+.testimonials-section h2 {
+  text-align: center;
+  font-size: clamp(2.1rem, 4vw, 2.9rem);
+  font-weight: 700;
+  margin-bottom: 52px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.testimonial-card {
+  position: relative;
+  background-color: #F8EEE8;
+  color: #111111;
+  border-radius: 14px;
+  padding: 72px 28px 28px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 290px;
+}
+
+/* White floral watermark peeking out at top-left of each card */
+.card-flower-watermark {
+  position: absolute;
+  top: -36px;
+  left: -18px;
+  width: 170px;
+  height: 170px;
+  z-index: 1;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle at 50% 22%, #FFFFFF 21%, transparent 22%),
+    radial-gradient(circle at 50% 78%, #FFFFFF 21%, transparent 22%),
+    radial-gradient(circle at 24% 36%, #FFFFFF 21%, transparent 22%),
+    radial-gradient(circle at 76% 36%, #FFFFFF 21%, transparent 22%),
+    radial-gradient(circle at 24% 64%, #FFFFFF 21%, transparent 22%),
+    radial-gradient(circle at 76% 64%, #FFFFFF 21%, transparent 22%);
+}
+
+.testimonial-card blockquote {
+  position: relative;
+  z-index: 2;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 36px;
+}
+
+.testimonial-card cite {
+  position: relative;
+  z-index: 2;
+  font-style: normal;
+  font-family: Verdana, sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  color: #333333;
+  text-transform: uppercase;
+}
+
+/* =========================================
+   RESPONSIVE MOBILE STACKING
+========================================= */
+@media (max-width: 900px) {
+  .beliefs-grid,
+  .testimonials-grid,
+  .split-banner {
+    grid-template-columns: 1fr;
+  }
+
+  .split-left {
+    min-height: 360px;
+  }
+}
