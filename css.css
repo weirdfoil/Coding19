@@ -1,0 +1,46 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+      background-color: #FFF5ED;
+}
+
+header{
+      padding: 22px 42px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #FFF5ED;
+  
+      top: 0;
+      position: sticky;
+      z-index: 1;
+}
+
+.header-left img{
+      height: 55px;
+      width: auto;
+      display: block;
+}
+
+/*------------------------------------------*/
+
+nav{
+      background-color: #FFDAC2;
+      padding: 12px 36px;  
+      border-radius: 20px;   
+}
+
+nav ul{
+      display: flex;
+      gap: 25px;
+      list-style: none;
+}
+
+nav a{
+      text-decoration: none;
+      color: #213472;
+}

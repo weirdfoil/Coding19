@@ -1,0 +1,7 @@
+{
+  "git-livesync.enabled": true,
+  "git-livesync.autoCommitAndSync": true,
+  "git-livesync.autoCommitAndSyncDelay": 30,
+  "git-livesync.autoPull": true,
+  "git-livesync.autoPullDelay": 5
+}
