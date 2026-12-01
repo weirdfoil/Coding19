@@ -1,26 +1,14 @@
-/* Reset & Base Variables */
-:root {
-  --bg-green: #22b573;
-  --bg-cream: #f4ece6;
-  --text-dark: #161616;
-  --text-muted: #333333;
-  --border-color: #222222;
-  --font-serif: 'Playfair Display', Georgia, serif;
-  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-}
-
-* {
-  box-sizing: border-box;
+*{
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 body {
-  font-family: var(--font-sans);
-  color: var(--text-dark);
-  background-color: var(--bg-cream);
+  color: black;
+  background-color: #F8EEE8;
   line-height: 1.5;
-  -webkit-font-smoothing: antialiased;
 }
 
 /* Hero Banner */
