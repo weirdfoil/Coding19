@@ -11,6 +11,8 @@ body{
   line-height: 1.5;
 }
 
+/*---------------------------------------*/
+
 .hero{
   background-color: #24C981;
   text-align: center;
@@ -38,7 +40,8 @@ body{
   margin: 0 auto;
 }
 
-/* Main Services Container */
+/*---------------------------------------*/
+
 .services-section {
   padding: 80px 24px 120px;
 }
@@ -57,13 +60,14 @@ body{
   margin-bottom: 64px;
 }
 
-/* Service Rows */
+/*---------------------------------------*/
+
 .the-thing{
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 40px;
   padding: 36px 0 48px;
-  border-top: 1px solid var(--border-color);
+  border-top: 1px solid black;
   align-items: start;
 }
 
@@ -74,7 +78,6 @@ body{
 }
 
 .service-title h3 {
-  font-family: var(--font-serif);
   font-size: 1.45rem;
   font-weight: 600;
   letter-spacing: -0.02em;
