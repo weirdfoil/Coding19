@@ -120,7 +120,7 @@ body {
 .about-section {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  background-color: var(--pure-white);
+  background-color: white;
 }
 
 .about-text{
