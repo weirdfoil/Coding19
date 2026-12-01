@@ -128,11 +128,10 @@ body {
   height: 26px;
   border-radius: 50%;
   background-color: black;
-  color: var(--emerald-green);
+  color: #24C981;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 0.75rem;
   text-decoration: none;
 }
 
