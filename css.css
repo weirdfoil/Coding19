@@ -37,20 +37,20 @@ body {
 
 /*---------------------------------------*/
 
-.hero-section {
+.hero-section{
   background-color: #24C981;
   padding: 1.5rem 4rem 2rem;
   position: relative;
 }
 
-.navbar {
+.navbar{
   display: flex;
   justify-content: space-between;
   align-items: center;
   margin-bottom: 2.5rem;
 }
 
-.logo {
+.logo{
   display: flex;
   align-items: center;
   gap: 0.5rem;
