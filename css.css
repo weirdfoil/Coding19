@@ -76,6 +76,8 @@ body {
   text-decoration: underline;
 }
 
+/*---------------------------------------*/
+
 .hero-grid{
   display: grid;
   grid-template-columns: 1fr 1fr;
