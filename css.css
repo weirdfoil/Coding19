@@ -371,7 +371,7 @@ h2, h3, blockquote {
 
 .comment-cards{
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(3, 1);
   gap: 28px;
 }
 
@@ -388,7 +388,7 @@ h2, h3, blockquote {
   min-height: 290px;
 }
 
-.cards blockquote {
+.cards blockquote{
   position: relative;
   z-index: 2;
   font-size: 1.25rem;
