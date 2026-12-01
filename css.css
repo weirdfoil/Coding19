@@ -314,7 +314,7 @@ h2, h3, blockquote {
 }
 
 .split-right h2 {
-  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-size: 40px;
   font-weight: 700;
   line-height: 1.08;
   margin-bottom: 36px;
@@ -362,6 +362,7 @@ h2, h3, blockquote {
   background-color: #F8EEE8;
   color: #111111;
   border-radius: 14px;
+
   padding: 72px 28px 28px;
   overflow: hidden;
   display: flex;
@@ -379,7 +380,7 @@ h2, h3, blockquote {
   margin-bottom: 36px;
 }
 
-.cards cite {
+.cards cite{
   position: relative;
   z-index: 2;
   font-style: normal;
