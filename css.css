@@ -233,7 +233,6 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 0 0 3px #24C981;
 }
 
 .belief-card h3 {
