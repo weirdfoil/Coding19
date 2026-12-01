@@ -1,0 +1,134 @@
+/* Reset & Base Variables */
+:root {
+  --bg-green: #22b573;
+  --bg-cream: #f4ece6;
+  --text-dark: #161616;
+  --text-muted: #333333;
+  --border-color: #222222;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-dark);
+  background-color: var(--bg-cream);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Hero Banner */
+.hero {
+  background-color: var(--bg-green);
+  text-align: center;
+  padding: 60px 20px 80px;
+}
+
+.dog-icon {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  margin: 0 auto 12px;
+  display: block;
+}
+
+.hero h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(2.8rem, 5vw, 4.2rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  margin-bottom: 14px;
+  transform: scaleY(1.08);
+}
+
+.hero p {
+  font-size: 0.95rem;
+  color: var(--text-dark);
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+/* Main Services Container */
+.services-section {
+  padding: 80px 24px 120px;
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.services-section h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin-bottom: 64px;
+}
+
+/* Service Rows */
+.service-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 36px 0 48px;
+  border-top: 1px solid var(--border-color);
+  align-items: start;
+}
+
+.service-title {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.service-title h3 {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  position: relative;
+  z-index: 2;
+}
+
+/* Pure CSS 6-petal flower shape using radial gradients */
+.css-flower {
+  position: absolute;
+  left: -10px;
+  width: 64px;
+  height: 64px;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.75;
+  background-image:
+    radial-gradient(circle at 50% 22%, #ffffff 16%, transparent 17%),
+    radial-gradient(circle at 50% 78%, #ffffff 16%, transparent 17%),
+    radial-gradient(circle at 25% 36%, #ffffff 16%, transparent 17%),
+    radial-gradient(circle at 75% 36%, #ffffff 16%, transparent 17%),
+    radial-gradient(circle at 25% 64%, #ffffff 16%, transparent 17%),
+    radial-gradient(circle at 75% 64%, #ffffff 16%, transparent 17%);
+}
+
+.service-desc {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  max-width: 440px;
+}
+
+/* Responsive Mobile Layout */
+@media (max-width: 768px) {
+  .service-row {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 28px 0 36px;
+  }
+}
