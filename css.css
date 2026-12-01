@@ -188,7 +188,7 @@ body {
 
 
 
-.beliefs-section {
+.nicewords{
   background-color: #F8EEE8;
   padding: 80px 0 96px;
   text-align: center;
@@ -200,39 +200,18 @@ body {
   margin-bottom: 56px;
 }
 
-.beliefs-grid {
+.nicewords-grid{
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 28px;
 }
 
-.belief-card {
+.nicewords-card {
   position: relative;
   background-color: #FCF9F7;
   border-radius: 16px;
   padding: 44px 28px 36px;
   margin-top: 24px;
-}
-
-/* Green scalloped badge sitting on the top edge */
-.badge-flower {
-  position: absolute;
-  top: -24px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 48px;
-  height: 48px;
-  border-radius: 50%;
-  background-color: #24C981;
-  border: 3px dashed #24C981;
-  color: #111111;
-  font-family: Georgia, serif;
-  font-weight: 700;
-  font-size: 0.95rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 0 0 3px #24C981;
 }
 
 .belief-card h3 {
