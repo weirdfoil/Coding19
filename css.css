@@ -186,30 +186,6 @@ body {
   font-weight: 700;
 }
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
-  color: #111111;
-  background-color: #F8EEE8;
-  line-height: 1.5;
-}
-
-h2, h3, blockquote {
-  font-family: Georgia, 'Times New Roman', serif;
-  letter-spacing: -0.02em;
-}
-
-.container {
-  max-width: 1120px;
-  margin: 0 auto;
-  padding: 0 24px;
-}
-
 /* =========================================
    1. OUR CORE BELIEFS
 ========================================= */
@@ -281,9 +257,9 @@ h2, h3, blockquote {
   min-height: 480px;
 }
 
-.split-left {
+.split-left{
   position: relative;
-  background-color: #5588FF;
+  background-color: #5483FA;
   display: flex;
   align-items: flex-end;
   justify-content: center;
