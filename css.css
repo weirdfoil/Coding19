@@ -274,10 +274,7 @@ h2, h3, blockquote {
   margin: 0 auto;
 }
 
-/* =========================================
-   2. SPLIT BANNER (CARE FOR EVERY STAGE)
-========================================= */
-.split-banner {
+.split-banner{
   display: grid;
   grid-template-columns: 1fr 1fr;
   background-color: #FFFFFF;
