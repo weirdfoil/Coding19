@@ -117,7 +117,7 @@ body {
 
 /*---------------------------------------*/
 
-.about-section {
+.about-section{
   display: grid;
   grid-template-columns: 1fr 1fr;
   background-color: white;
@@ -130,7 +130,7 @@ body {
   justify-content: space-between;
 }
 
-.about-text h2 {
+.about-text h2{
   font-size: clamp(2.2rem, 3.2vw, 3rem);
   margin-bottom: 4rem;
 }
