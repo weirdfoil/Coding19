@@ -204,7 +204,6 @@ body {
 }
 
 .nicewords-card h3 {
-  font-size: 1.15rem;
   font-weight: 700;
   margin-bottom: 12px;
 }
@@ -228,7 +227,7 @@ body {
   padding-top: 40px;
 }
 
-.cat-img {
+.cat-img{
   position: relative;
   z-index: 2;
   max-height: 360px;
@@ -237,7 +236,7 @@ body {
   display: block;
 }
 
-.split-right {
+.split-right{
   background-color: #FFFFFF;
   display: flex;
   flex-direction: column;
@@ -247,7 +246,7 @@ body {
   padding: 60px 40px;
 }
 
-.split-right h2 {
+.split-right h2{
   font-size: 40px;
   font-weight: 700;
   line-height: 1.08;
@@ -260,6 +259,8 @@ body {
   max-width: 310px;
   margin-bottom: 22px;
 }
+
+/*---------------------------------------*/
 
 .pill{
   display: inline-block;
@@ -324,3 +325,5 @@ body {
   color: #333333;
   text-transform: uppercase;
 }
+
+/*---------------------------------------*/
