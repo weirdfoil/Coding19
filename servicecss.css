@@ -75,7 +75,7 @@ body {
 }
 
 /* Service Rows */
-.service-row {
+.the-thing{
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 40px;
@@ -97,24 +97,6 @@ body {
   letter-spacing: -0.02em;
   position: relative;
   z-index: 2;
-}
-
-/* Pure CSS 6-petal flower shape using radial gradients */
-.css-flower {
-  position: absolute;
-  left: -10px;
-  width: 64px;
-  height: 64px;
-  z-index: 1;
-  pointer-events: none;
-  opacity: 0.75;
-  background-image:
-    radial-gradient(circle at 50% 22%, #ffffff 16%, transparent 17%),
-    radial-gradient(circle at 50% 78%, #ffffff 16%, transparent 17%),
-    radial-gradient(circle at 25% 36%, #ffffff 16%, transparent 17%),
-    radial-gradient(circle at 75% 36%, #ffffff 16%, transparent 17%),
-    radial-gradient(circle at 25% 64%, #ffffff 16%, transparent 17%),
-    radial-gradient(circle at 75% 64%, #ffffff 16%, transparent 17%);
 }
 
 .service-desc {
