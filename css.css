@@ -81,13 +81,13 @@ body {
   margin: 0 auto;
 }
 
-.hero-content {
+.hero-content{
   position: relative;
   padding-top: 2rem;
 }
 
-.hero-content h1 {
-  font-size: clamp(2.8rem, 4.5vw, 4.2rem);
+.hero-content h1{
+  font-size: 50px;
   margin-bottom: 1.25rem;
 }
 
