@@ -1,19 +1,9 @@
-:root {
-  --emerald-green: #22B567;
-  --soft-blush: #FDECE8;
-  --pastel-pink: #F7C6D9;
-  --warm-cream: #F6F1EA;
-  --dark-ink: #111915;
-  --pure-white: #FFFFFF;
 
-  --font-serif: 'Playfair Display', Georgia, serif;
-  --font-sans: 'Plus Jakarta Sans', -apple-system, sans-serif;
-}
-
-* {
+*{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
 body {
