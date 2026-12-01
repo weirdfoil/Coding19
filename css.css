@@ -67,16 +67,12 @@ body {
   font-size: 0.85rem;
 }
 
-.nav-links a.active {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
-
 .hero-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   align-items: center;
   gap: 3rem;
+
   max-width: 1200px;
   margin: 0 auto;
 }
