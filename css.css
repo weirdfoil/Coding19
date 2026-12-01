@@ -111,6 +111,11 @@ body {
   margin-bottom: 1.75rem;
 }
 
+.hero-media img{
+      width: 100px;
+      height: auto;
+}
+
 .social-bar {
   gap: 0.5rem;
   margin-top: 1.5rem;
