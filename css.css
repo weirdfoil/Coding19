@@ -203,18 +203,10 @@ body {
   color: #111111;
 }
 
-.belief-card h3 {
+.nicewords-card h3 {
   font-size: 1.15rem;
   font-weight: 700;
   margin-bottom: 12px;
-}
-
-.belief-card p {
-  font-size: 0.78rem;
-  color: #444444;
-  line-height: 1.55;
-  max-width: 260px;
-  margin: 0 auto;
 }
 
 /*---------------------------------------*/
