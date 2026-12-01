@@ -7,13 +7,10 @@
 }
 
 body {
-  font-family: var(--font-sans);
-  color: var(--dark-ink);
-  background-color: var(--pure-white);
+  color: black;
+  background-color: white;
   line-height: 1.5;
 }
-
-
 
 .btn-dark {
   display: inline-block;
@@ -43,7 +40,7 @@ body {
 
 /* ================= HERO SECTION ================= */
 .hero-section {
-  background-color: var(--emerald-green);
+  background-color: #24C981;
   padding: 1.5rem 4rem 2rem;
   position: relative;
 }
