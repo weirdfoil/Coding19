@@ -156,38 +156,6 @@ body {
 
 /*---------------------------------------*/
 
-.thing{
-  background-color: #F8EEE8;
-  padding: 5rem 2rem 3rem;
-  text-align: center;
-}
-
-.thing h2{
-  font-size: 30px;
-  transform-origin: center;
-  margin-bottom: 3rem;
-}
-
-.badges{
-  display: flex;
-  justify-content: space-around;
-  max-width: 900px;
-  margin: 0 auto;
-}
-
-.badge{
-  background-color: #24C981;
-  width: 68px;
-  height: 68px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-weight: 700;
-}
-
-
-
 .nicewords{
   background-color: #F8EEE8;
   padding: 80px 0 96px;
@@ -226,7 +194,7 @@ body {
   top: -24px;
   left: 50%;
   transform: translateX(-50%);
-  
+
   width: 48px;
   height: 48px;
   border-radius: 50%;
