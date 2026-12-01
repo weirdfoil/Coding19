@@ -182,7 +182,7 @@ body {
   margin-top: 24px;
 }
 
-
+/*---------------------------------------*/
 
 .badge-flower {
   font-size: 0.95rem;
@@ -216,6 +216,8 @@ body {
   max-width: 260px;
   margin: 0 auto;
 }
+
+/*---------------------------------------*/
 
 .split-banner{
   display: grid;
