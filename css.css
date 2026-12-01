@@ -176,8 +176,9 @@ body {
   display: block;
 }
 
-/* ================= CORE BELIEFS ================= */
-.beliefs-section{
+/*---------------------------------------*/
+
+.thing{
   background-color: var(--warm-cream);
   padding: 5rem 2rem 3rem;
   text-align: center;
