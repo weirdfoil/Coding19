@@ -345,7 +345,7 @@ h2, h3, blockquote {
   margin-bottom: 22px;
 }
 
-.pill-btn{
+.pill{
   display: inline-block;
   background-color: #080808;
   color: #FFFFFF;
@@ -356,7 +356,7 @@ h2, h3, blockquote {
   transition: opacity 0.2s ease;
 }
 
-.testimonials-section {
+.testimonials-section{
   background-color: #080808;
   color: #FFFFFF;
   padding: 84px 0 96px;
