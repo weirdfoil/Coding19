@@ -217,7 +217,7 @@ body {
 
 
 .badge-flower {
-  font-size: 1px;
+  font-size: 0.95rem;
   display: flex;
   align-items: center;
   justify-content: center;
