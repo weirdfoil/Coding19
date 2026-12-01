@@ -157,7 +157,7 @@ body {
 /*---------------------------------------*/
 
 .thing{
-  background-color: var(--warm-cream);
+  background-color: #F8EEE8;
   padding: 5rem 2rem 3rem;
   text-align: center;
 }
@@ -176,6 +176,7 @@ body {
 }
 
 .badge{
+      background-color: #24C981;
   width: 68px;
   height: 68px;
   display: flex;
