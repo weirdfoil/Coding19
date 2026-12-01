@@ -72,6 +72,10 @@ body {
   text-decoration: none;
 }
 
+.nav-links a:hover{
+  text-decoration: underline;
+}
+
 .hero-grid{
   display: grid;
   grid-template-columns: 1fr 1fr;
