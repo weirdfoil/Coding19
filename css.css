@@ -189,14 +189,14 @@ body {
   margin-bottom: 3rem;
 }
 
-.badges {
+.badges{
   display: flex;
   justify-content: space-around;
   max-width: 900px;
   margin: 0 auto;
 }
 
-.badge {
+.badge{
   width: 68px;
   height: 68px;
   display: flex;
