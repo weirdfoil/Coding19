@@ -1,32 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css.css">
-    <title>puppy .</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FaunaKind Vets</title>
+  <!-- Google Fonts for Condensed Serif & Clean Sans-Serif -->
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- FontAwesome for Social Icons -->
+  <link rel="stylesheet" href="https://cloudflare.com">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-    <div class="header-left">
-        <a href="index.html">
-            <h1>
-                <img src="https://static.wixstatic.com/media/c837a6_e8a8c1a4e6cf43efa08495dd105d8052~mv2.png" alt="puppy">
-            </h1>
-            </a>
-        </div>
 
-        <nav>
-            <ul>
-                <li><a href="">About Us</a></li>
-                <li><a href="">Rooms</a></li>
-                <li><a href="">Programs</a></li>
-                <li><a href="">Educators</a></li>
-                <li><a href="">Admissions</a></li>
-                <li><a href="">Contact</a></li>
-            </ul>
-        </nav>
-    </header> 
-    
+  <!-- HERO SECTION -->
+  <header class="hero-section">
+    <nav class="navbar">
+      <div class="logo">
+        <!-- Simple SVG Leaf/Ear Icon -->
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M17 3C12 3 7 8 7 14C7 17.5 9 20 11 21C11 16 14 11 19 9C19 6 18 3 17 3Z"/>
+        </svg>
+        <span>FaunaKind<br><strong>Vets</strong></span>
+      </div>
+      <div class="nav-links">
+        <a href="#" class="active">Home</a>
+        <a href="#">Services</a>
+        <a href="#">About</a>
+        <a href="#" class="btn-outline">Book an Appointment</a>
+      </div>
+    </nav>
+
+    <div class="hero-grid">
+      <!-- Left: Dog Image inside 3-Tier Cloud Blob -->
+      <div class="hero-media">
+        <svg class="cloud-blob" viewBox="0 0 400 420" xmlns="http://w3.org">
+          <defs>
+            <clipPath id="cloudClip">
+              <path d="M 100,20 C 160,10 240,10 300,20 C 360,30 370,100 320,130 C 380,150 385,240 320,270 C 375,300 365,380 290,395 C 220,410 150,410 95,390 C 30,370 25,295 80,270 C 15,240 20,150 85,130 C 35,100 45,30 100,20 Z" />
+            </clipPath>
+          </defs>
+          <!-- Pink Background Shape -->
+          <path fill="#FDECE8" d="M 100,20 C 160,10 240,10 300,20 C 360,30 370,100 320,130 C 380,150 385,240 320,270 C 375,300 365,380 290,395 C 220,410 150,410 95,390 C 30,370 25,295 80,270 C 15,240 20,150 85,130 C 35,100 45,30 100,20 Z" />
+          <!-- Replace href with your transparent PNG of a dog -->
+          <image href="https://unsplash.com" x="40" y="30" width="320" height="390" preserveAspectRatio="xMidYMax slice" clip-path="url(#cloudClip)" />
+        </svg>
+      </div>
+
+      <!-- Right: Headline, Subtext & Pink Starburst -->
+      <div class="hero-content">
+        <!-- 12-Point Pink Starburst SVG -->
+        <svg class="starburst" viewBox="0 0 100 100">
+          <polygon fill="#F7C6D9" points="50,0 59,28 85,15 72,41 100,50 72,59 85,85 59,72 50,100 41,72 15,85 28,59 0,50 28,41 15,15 41,28"/>
+        </svg>
+
+        <h1>Compassion in<br>Every Paw Print</h1>
+        <p>Gentle, modern veterinary care designed for your beloved companion's well-being</p>
+        <a href="#" class="btn-dark">Explore Our Services</a>
+      </div>
+    </div>
+
+    <!-- Bottom Right Social Icons -->
+    <div class="social-bar">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+    </div>
+  </header>
+
+  <!-- ABOUT SPLIT SECTION -->
+  <section class="about-section">
+    <div class="about-text">
+      <h2>More Than a Clinic,<br>We're Family</h2>
+      
+      <div class="about-bottom-group">
+        <!-- Minimalist Hedgehog Line Icon -->
+        <svg class="hedgehog-icon" width="44" height="32" viewBox="0 0 64 44" fill="none" stroke="#111915" stroke-width="2.5">
+          <path d="M12 34C10 26 14 14 26 12L30 6L35 12L41 7L44 14L51 11L51 19L58 20L53 27L58 32L50 35H12Z" stroke-linejoin="round"/>
+          <circle cx="18" cy="26" r="1.5" fill="#111915"/>
+        </svg>
+        <p>At FaunaKind Vets, we blend expert medical care with a heartfelt understanding of the bond you share with your pet. Our approach creates a calm, welcoming space for healing and happiness.</p>
+        <a href="#" class="btn-dark">Meet Our Vets</a>
+      </div>
+    </div>
+
+    <div class="about-image">
+      <img src="https://unsplash.com" alt="Veterinarian examining golden retriever">
+    </div>
+  </section>
+
+  <!-- CORE BELIEFS SECTION -->
+  <section class="beliefs-section">
+    <h2>Our Core Beliefs</h2>
+    <div class="beliefs-badges">
+      <div class="badge"><span>01</span></div>
+      <div class="badge"><span>02</span></div>
+      <div class="badge"><span>03</span></div>
+    </div>
+  </section>
+
 </body>
 </html>
