@@ -72,7 +72,9 @@ body {
   text-decoration: none;
 }
 
-
+.active{
+  text-decoration: underline;
+}
 
 .nav-links a:hover, .dark:hover{
   text-decoration: underline;
