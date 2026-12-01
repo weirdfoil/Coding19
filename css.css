@@ -176,13 +176,13 @@ body {
 }
 
 .badge{
-      background-color: #24C981;
+  background-color: #24C981;
   width: 68px;
   height: 68px;
+
   display: flex;
   align-items: center;
   justify-content: center;
   font-weight: 700;
-  font-size: 0.85rem;
 }
 
