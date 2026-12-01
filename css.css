@@ -151,8 +151,8 @@ body {
   text-align: center;
 }
 
-.beliefs-section h2 {
-  font-size: clamp(2rem, 3vw, 2.75rem);
+.thing h2{
+  font-size: 30px;
   transform-origin: center;
   margin-bottom: 3rem;
 }
