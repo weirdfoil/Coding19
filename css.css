@@ -123,11 +123,11 @@ body {
   margin-top: 1.5rem;
 }
 
-.social-bar a {
+.social a{
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  background-color: var(--dark-ink);
+  background-color: black;
   color: var(--emerald-green);
   display: flex;
   align-items: center;
