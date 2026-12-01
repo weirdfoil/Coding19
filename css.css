@@ -214,6 +214,28 @@ body {
   margin-top: 24px;
 }
 
+
+
+.badge-flower {
+  position: absolute;
+  top: -24px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #24C981;
+  border: 3px dashed #24C981;
+  color: #111111;
+  font-family: Georgia, serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 0 3px #24C981;
+}
+
 .belief-card h3 {
   font-size: 1.15rem;
   font-weight: 700;
