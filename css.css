@@ -222,26 +222,10 @@ h1, h2 {
 .badge {
   width: 68px;
   height: 68px;
-  background-color: var(--emerald-green);
-  /* Scalloped / flower badge shape via clip-path */
-  clip-path: polygon(
-    50% 0%, 63% 7%, 77% 4%, 85% 15%, 96% 23%, 93% 37%, 100% 50%, 
-    93% 63%, 96% 77%, 85% 85%, 77% 96%, 63% 93%, 50% 100%, 37% 93%, 
-    23% 96%, 15% 85%, 4% 77%, 7% 63%, 0% 50%, 7% 37%, 4% 23%, 
-    15% 15%, 23% 4%, 37% 7%
-  );
   display: flex;
   align-items: center;
   justify-content: center;
   font-weight: 700;
   font-size: 0.85rem;
-}
-
-/* ================= RESPONSIVE ================= */
-@media (max-width: 860px) {
-  .hero-section { padding: 1.5rem; }
-  .hero-grid, .about-section { grid-template-columns: 1fr; }
-  .about-text { padding: 3rem 1.5rem; }
-  .starburst { top: -1rem; right: 0; width: 60px; height: 60px; }
 }
 
