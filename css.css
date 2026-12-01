@@ -5,7 +5,7 @@
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
 
-body {
+body{
   color: black;
   background-color: white;
   line-height: 1.5;
@@ -21,7 +21,6 @@ body {
   font-weight: 500;
   padding: 0.75rem 1.5rem;
   border-radius: 999px;
-  transition: opacity 0.2s;
 }
 
 .appointment{
