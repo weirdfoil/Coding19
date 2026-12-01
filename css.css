@@ -397,7 +397,7 @@ h2, h3, blockquote {
   margin-bottom: 36px;
 }
 
-.testimonial-card cite {
+.cards cite {
   position: relative;
   z-index: 2;
   font-style: normal;
