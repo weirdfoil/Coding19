@@ -356,20 +356,20 @@ h2, h3, blockquote {
   transition: opacity 0.2s ease;
 }
 
-.testimonials-section{
+.comments-hi{
   background-color: #080808;
   color: #FFFFFF;
   padding: 84px 0 96px;
 }
 
-.testimonials-section h2 {
+.comments-hi h2{
   text-align: center;
   font-size: clamp(2.1rem, 4vw, 2.9rem);
   font-weight: 700;
   margin-bottom: 52px;
 }
 
-.testimonials-grid {
+.commentcards{
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 28px;
@@ -388,7 +388,7 @@ h2, h3, blockquote {
   min-height: 290px;
 }
 
-.testimonial-card blockquote {
+.cards blockquote {
   position: relative;
   z-index: 2;
   font-size: 1.25rem;
