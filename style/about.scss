@@ -1,6 +1,3 @@
-
-// VARIABLES
-
 $font-family-1: Verdana, Geneva, Tahoma, sans-serif;
 $font-serif: Georgia, 'Times New Roman', serif;
 
@@ -12,8 +9,7 @@ $background-pink: #F8BBD5;
 $background-green: #24C981;
 $background-white: #FFFFFF;
 
-
-// GLOBAL
+/*-------------------------------------------------*/
 
 * {
   margin: 0;
@@ -38,8 +34,7 @@ img {
   max-width: 100%;
 }
 
-
-// HERO SECTION
+/*-------------------------------------------------*/
 
 .about-hero {
   background: $background-pink;
@@ -47,8 +42,7 @@ img {
   padding: 20px 5% 75px;
 }
 
-
-// NAVIGATION
+/*-------------------------------------------------*/
 
 .navbar {
   max-width: 1020px;
@@ -85,10 +79,10 @@ img {
   }
 
   .appointment {
-    border: 1px solid $color-black;
-    border-radius: 999px;
-    padding: 8px 17px;
-    transition: background 0.2s ease;
+    border: 1px solid $border-color-1;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: 500;
 
     &:hover {
       background: rgba(255, 255, 255, 0.3);
@@ -107,9 +101,6 @@ img {
   cursor: pointer;
   padding: 8px;
 }
-
-
-// HERO CONTENT
 
 .hero-content {
   text-align: center;
@@ -146,8 +137,7 @@ img {
   }
 }
 
-
-// ABOUT INTRODUCTION
+/*-------------------------------------------------*/
 
 .about-introduction {
   max-width: 1020px;
@@ -200,8 +190,7 @@ img {
   }
 }
 
-
-// TABLET
+/*-------------------------------------------------*/
 
 @media (max-width: 1024px) {
 
@@ -224,20 +213,14 @@ img {
 
 }
 
-
-// MOBILE
+/*-------------------------------------------------*/
 
 @media (max-width: 768px) {
 
-  // HERO
-
-  .about-hero {
+    .about-hero {
     min-height: auto;
     padding: 18px 20px 65px;
   }
-
-
-  // NAVIGATION
 
   .navbar {
     position: relative;
@@ -260,7 +243,7 @@ img {
     height: 45px;
   }
 
-  // FULL SCREEN BURGER MENU
+/*-------------------------------------------------*/
 
   .nav-links {
     display: none;
@@ -316,8 +299,7 @@ img {
     display: inline-block;
   }
 
-
-  // HERO CONTENT
+/*-------------------------------------------------*/
 
   .hero-content {
     margin-top: 50px;
@@ -342,7 +324,7 @@ img {
   }
 
 
-  // ABOUT SECTION
+/*-------------------------------------------------*/
 
   .about-introduction {
     grid-template-columns: 1fr;
@@ -384,7 +366,7 @@ img {
 }
 
 
-// SMALL PHONES
+/*-------------------------------------------------*/
 
 @media (max-width: 380px) {
 
@@ -407,16 +389,3 @@ img {
 
 }
 
-@media (prefers-reduced-motion: reduce) {
-
-  html {
-    scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
-  }
-
-}
