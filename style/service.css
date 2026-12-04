@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+  color: black;
+  background-color: #F8EEE8;
+  line-height: 1.5;
+}
+
+.appointment {
+  border: 1px solid black;
+  padding: 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  color: black;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.hero-section {
+  background-color: #24C981;
+  padding: 1.5rem 4rem 2rem;
+  position: relative;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: transparent;
+}
+
+.logo img {
+  height: 55px;
+  width: auto;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  font-size: 0.85rem;
+}
+
+.hello,
+.appointment a {
+  color: black;
+  text-decoration: none;
+}
+
+.active {
+  color: black;
+  text-decoration: underline;
+}
+
+.nav-links a:hover,
+.dark:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background-color: #24C981;
+  text-align: center;
+  padding: 60px 20px 80px;
+}
+.hero h1 {
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.hero p {
+  font-size: 0.95rem;
+  color: black;
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.dog-icon {
+  width: 56px;
+  height: 56px;
+  -o-object-fit: contain;
+     object-fit: contain;
+  margin: 0 auto 12px;
+  display: block;
+}
+
+.services-section {
+  padding: 80px 24px 120px;
+}
+.services-section h2 {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 3.5vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin-bottom: 64px;
+}
+
+.container {
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.the-thing {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 36px 0 48px;
+  border-top: 1px solid black;
+  align-items: start;
+}
+
+.service-title {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.service-title h3 {
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  position: relative;
+  z-index: 2;
+}
+
+.service-desc {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  max-width: 440px;
+}/*# sourceMappingURL=service.css.map */
