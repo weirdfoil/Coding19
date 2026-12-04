@@ -48,15 +48,11 @@
 
     <div class="hero-content">
 
-      <img
-        src="https://hips.hearstapps.com/hmg-prod/images/dog-puppy-on-garden-royalty-free-image-1586966191.jpg?crop=0.752xw:1.00xh;0.175xw,0&resize=1200:*"
-        alt="Puppy"
-        class="dog-icon">
+      <img src="https://hips.hearstapps.com/hmg-prod/images/dog-puppy-on-garden-royalty-free-image-1586966191.jpg?crop=0.752xw:1.00xh;0.175xw,0&resize=1200:*" alt="Puppy" class="dog-icon">
 
       <h1>Our Services</h1>
       <p>
-        From routine care to advanced treatments,
-        discover how we support your pet.
+        From routine care to advanced treatments, discover how we support your pet.
       </p>
     </div>
   </div>
@@ -64,21 +60,17 @@
 
 
 <main class="services-section">
-
   <div class="container">
-
     <h2>
       Gentle Care for Every Stage<br>
       of Your Companion's Life
     </h2>
 
     <div class="services-list">
-
       <article class="the-thing">
         <div class="service-title">
           <h3>Preventative Wellness Exams</h3>
         </div>
-
         <p class="service-desc">
           Proactive health management is the foundation of a joyful life.
           Our comprehensive physical assessments are designed to catch
@@ -91,7 +83,6 @@
         <div class="service-title">
           <h3>Advanced Dental Care</h3>
         </div>
-
         <p class="service-desc">
           A healthy mouth is essential to whole-body wellness.
           From gentle routine cleanings to specialized surgical
@@ -104,7 +95,6 @@
         <div class="service-title">
           <h3>Surgical & Emergency Procedures</h3>
         </div>
-
         <p class="service-desc">
           Our doctors combine expert technical mastery with deep empathy.
           We provide state-of-the-art soft-tissue surgery and rapid
@@ -117,7 +107,6 @@
         <div class="service-title">
           <h3>Diagnostic Imaging & Lab Work</h3>
         </div>
-
         <p class="service-desc">
           Insightful mapping is the first step to healing.
           Using non-invasive digital imagery and in-depth laboratory
@@ -125,47 +114,11 @@
           personalized treatment plans centered on compassionate recovery.
         </p>
       </article>
-
     </div>
-
   </div>
-
 </main>
 
-<script>
-  const menuToggle = document.querySelector('.menu-toggle');
-  const navLinks = document.querySelector('.nav-links');
-
-  menuToggle.addEventListener('click', () => {
-    const isOpen = navLinks.classList.toggle('show');
-
-    menuToggle.setAttribute('aria-expanded', isOpen);
-
-    menuToggle.setAttribute(
-      'aria-label',
-      isOpen ? 'Close navigation menu' : 'Open navigation menu'
-    );
-
-    menuToggle.innerHTML = isOpen
-      ? '<i class="fa-solid fa-xmark"></i>'
-      : '<i class="fa-solid fa-bars"></i>';
-
-    document.body.style.overflow = isOpen ? 'hidden' : '';
-  });
-
-  navLinks.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => {
-      navLinks.classList.remove('show');
-
-      menuToggle.setAttribute('aria-expanded', 'false');
-      menuToggle.setAttribute('aria-label', 'Open navigation menu');
-
-      menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
-
-      document.body.style.overflow = '';
-    });
-  });
-</script>
+  <script src="/js/script.js" defer></script>
 
 </body>
 </html>
