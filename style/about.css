@@ -58,7 +58,7 @@ img {
 }
 .nav-links .appointment {
   border: 1px solid #080808;
-  border-radius: 999px;
+  border-radius: 6px;
   padding: 8px 17px;
   transition: background 0.2s ease;
 }
