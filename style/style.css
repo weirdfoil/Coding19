@@ -296,14 +296,11 @@ body {
   text-transform: uppercase;
 }
 
+/*-------------------------------------------------*/
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
 }
 
 body {
@@ -323,6 +320,7 @@ img {
   margin-inline: auto;
 }
 
+/*-------------------------------------------------*/
 .dark {
   display: inline-block;
   background: black;
@@ -351,6 +349,7 @@ img {
   opacity: 0.8;
 }
 
+/*-------------------------------------------------*/
 .hero-section {
   background: #24C981;
   padding: 24px 5%;
@@ -443,6 +442,7 @@ img {
   margin-bottom: 28px;
 }
 
+/*-------------------------------------------------*/
 .social {
   display: flex;
   gap: 12px;
@@ -464,6 +464,7 @@ img {
   transform: translateY(-3px);
 }
 
+/*-------------------------------------------------*/
 .about-section {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -499,6 +500,7 @@ img {
   display: block;
 }
 
+/*-------------------------------------------------*/
 .nicewords {
   background: #F8EEE8;
   padding: 90px 0 100px;
@@ -549,6 +551,7 @@ img {
   color: #111111;
 }
 
+/*-------------------------------------------------*/
 .split-banner {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -595,6 +598,7 @@ img {
   margin-bottom: 25px;
 }
 
+/*-------------------------------------------------*/
 .comments-hi {
   background: #080808;
   color: #FFFFFF;
@@ -639,6 +643,7 @@ img {
   text-transform: uppercase;
 }
 
+/*-------------------------------------------------*/
 @media (max-width: 1024px) {
   .hero-section {
     padding-inline: 4%;
@@ -669,7 +674,7 @@ img {
     font-size: 1rem;
   }
 }
-/* MOBILE BURGER MENU */
+/*-------------------------------------------------*/
 @media (max-width: 768px) {
   .navbar {
     position: relative;
@@ -728,8 +733,7 @@ img {
   .menu-toggle {
     transition: transform 0.2s ease;
   }
-  .menu-toggle:focus-visible,
-  .nav-links a:focus-visible {
+  .menu-toggle:focus-visible, .nav-links a:focus-visible {
     outline: 2px solid black;
     outline-offset: 4px;
   }

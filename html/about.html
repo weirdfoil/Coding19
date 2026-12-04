@@ -1,26 +1,79 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css.css">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>about the. thing</title>
+  <link rel="stylesheet" href="/style/about.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
+
 <body>
-  <header class="hero-section">
+  <header class="about-hero">
     <nav class="navbar">
-      <div class="logo">
-        <img src="https://static.wixstatic.com/media/c837a6_e8a8c1a4e6cf43efa08495dd105d8052~mv2.png" alt="Logo">
-      </div>
-      <div class="nav-links">
+      <a href="index.html" class="logo">
+        <img
+          src="https://static.wixstatic.com/media/c837a6_e8a8c1a4e6cf43efa08495dd105d8052~mv2.png" alt="FaunaKind Vets Logo">
+      </a>
+
+      <button
+        class="menu-toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-links">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <div class="nav-links" id="nav-links">
         <a href="index.html" class="hello">Home</a>
         <a href="services.html" class="hello">Services</a>
-        <a href="#top" class="active">About</a>
-        <a href="appointment.html" class="appointment">Book an Appointment</a>
+        <a href="about.html" class="active">About</a>
+        <a href="appointment.html" class="appointment">
+          Book an Appointment
+        </a>
       </div>
     </nav>
+
+    <div class="hero-content">
+      <img src="images/cat-line-art.png" alt="Cute cat illustration" class="cat-icon">
+      <h1>
+        Our Heart-Led<br>
+        Approach to Healing
+      </h1>
+      <p>
+        Discover the philosophy and the people at the core of
+        FaunaKind Vets
+      </p>
+    </div>
   </header>
 
-    aq araferi davwere  jer . 👍
+  <main>
+    <section class="antroduction">
+      <div class="acontent">
+        <h2>
+          Where Kindness<br>
+          Meets Expertise
+        </h2>
+        <div class="description">
+          <p>
+            We founded FaunaKind Vets on the principle that
+            medical excellence and emotional support should
+            go hand-in-hand. We believe in creating a sanctuary
+            where pets feel safe and owners feel empowered.
+            Our team is dedicated to continuous learning and
+            applying the most compassionate techniques in
+            veterinary medicine.
+          </p>
+        </div>
+      </div>
+
+      <div class="about-image">
+        <img src="https://static.wixstatic.com/media/c837a6_503a8386a1ad4dd69c3aa326635c9145~mv2.jpg/v1/fill/w_735,h_616,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_auto/Vet_Gemini%203%20(Nano%20Banana%20Pro)_2026-03-24_12-28-24.jpg" alt="awwww puppy">
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/script.js" defer></script>
 </body>
 </html>

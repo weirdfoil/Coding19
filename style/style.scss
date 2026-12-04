@@ -19,14 +19,12 @@ $background-color-8: #080808;
 $border-color-1: black;
 $border-color-2: #24C981;
 
+/*-------------------------------------------------*/
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
 }
 
 body {
@@ -46,7 +44,7 @@ img {
   margin-inline: auto;
 }
 
-// BUTTONS
+/*-------------------------------------------------*/
 
 .dark {
   display: inline-block;
@@ -78,7 +76,7 @@ img {
   }
 }
 
-// HERO
+/*-------------------------------------------------*/
 
 .hero-section {
   background: $background-color-3;
@@ -178,7 +176,7 @@ img {
   }
 }
 
-// SOCIAL
+/*-------------------------------------------------*/
 
 .social {
   display: flex;
@@ -203,7 +201,7 @@ img {
   }
 }
 
-// ABOUT
+/*-------------------------------------------------*/
 
 .about-section {
   display: grid;
@@ -242,7 +240,7 @@ img {
   }
 }
 
-// CORE BELIEFS
+/*-------------------------------------------------*/
 
 .nicewords {
   background: $background-color-4;
@@ -280,7 +278,7 @@ img {
   }
 }
 
-.badge-flower {
+.badge-flower{
   font-size: 0.95rem;
   display: flex;
   align-items: center;
@@ -297,7 +295,7 @@ img {
   color: $color-4;
 }
 
-// SPLIT BANNER
+/*-------------------------------------------------*/
 
 .split-banner {
   display: grid;
@@ -346,7 +344,7 @@ img {
   }
 }
 
-// TESTIMONIALS
+/*-------------------------------------------------*/
 
 .comments-hi {
   background: $background-color-8;
@@ -395,7 +393,7 @@ img {
   }
 }
 
-// TABLET
+/*-------------------------------------------------*/
 
 @media (max-width: 1024px) {
 
@@ -437,12 +435,9 @@ img {
   }
 }
 
-// MOBILE
+/*-------------------------------------------------*/
 
-
-/* MOBILE BURGER MENU */
-
-@media (max-width: 768px) {
+@media (max-width: 768px){
 
   .navbar {
     position: relative;
@@ -515,13 +510,10 @@ img {
     transition: transform 0.2s ease;
   }
 
-  .menu-toggle:focus-visible,
-  .nav-links a:focus-visible {
+  .menu-toggle:focus-visible, .nav-links a:focus-visible {
     outline: 2px solid black;
     outline-offset: 4px;
   }
-
-  // HERO
 
   .hero-grid {
     grid-template-columns: 1fr;
@@ -560,7 +552,7 @@ img {
     margin-top: 15px;
   }
 
-  // ABOUT
+/*-------------------------------------------------*/
 
   .about-section {
     grid-template-columns: 1fr;
@@ -592,7 +584,7 @@ img {
     }
   }
 
-  // CORE BELIEFS
+/*-------------------------------------------------*/
 
   .nicewords {
     padding: 65px 0 75px;
@@ -617,7 +609,7 @@ img {
     }
   }
 
-  // SPLIT BANNER
+/*-------------------------------------------------*/
 
   .split-banner {
     grid-template-columns: 1fr;
@@ -647,7 +639,7 @@ img {
     }
   }
 
-  // TESTIMONIALS
+/*-------------------------------------------------*/
 
   .comments-hi {
     padding: 65px 0 75px;
@@ -675,7 +667,7 @@ img {
   }
 }
 
-// SMALL PHONES
+/*-------------------------------------------------*/
 
 @media (max-width: 380px) {
 
@@ -691,8 +683,7 @@ img {
     padding-inline: 20px;
   }
 
-  .nicewords h2,
-  .comments-hi h2 {
+  .nicewords h2, .comments-hi h2 {
     font-size: 28px;
   }
 
@@ -700,20 +691,11 @@ img {
     padding-inline: 20px;
   }
 
-  .dark,
-  .pill {
+  .dark, .pill {
     font-size: 0.82rem;
     padding: 12px 20px;
   }
 }
 
-// ACCESSIBILITY
+/*-------------------------------------------------*/
 
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    scroll-behavior: auto !important;
-    transition-duration: 0.01ms !important;
-  }
-}
