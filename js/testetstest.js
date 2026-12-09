@@ -18,3 +18,10 @@
 
 // console.log(userAge);
 // console.log(typeof result);
+
+// // count ++; 
+// // count --;
+
+let count = 2;
+
+count+=
