@@ -29,19 +29,21 @@
 
 // console.log(count);
 
-let x = '13'
-let y = 13;
+// let x = '13'
+// let y = 13;
 
-console.log(typeof x)
-console.log(typeof y)
+// console.log(typeof x)
+// console.log(typeof y)
 
-console.log(x <= y)
+// console.log(x <= y)
 
-console.log(x = y) // = 13
-console.log(x == y); // = true
-console.log(x === y); // = true
+// console.log(x = y) // = 13
+// console.log(x == y); // = true
+// console.log(x === y); // = true
 
 let x = 'hello'
 let y = 'students'
 
 let result = x + " " + y;
+
+console.log(result)
