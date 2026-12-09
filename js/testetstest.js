@@ -33,3 +33,6 @@ let x = '13'
 let y = 13;
 
 console.log(typeof x)
+console.log(typeof y)
+
+console.log(x == y);
