@@ -50,7 +50,7 @@
 
 // alert('HELLLOOO');
 
-// const userName = prompt('...Hey, what is your name...?')
+const userName = prompt('...Hey, what is your name...?')
 
 const conf = confirm("Are you sure about this?")
 
