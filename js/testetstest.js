@@ -11,10 +11,10 @@
 
 // const userName = "John"
 
-let x = 10;
-let y = 2;
+// let x = 10;
+// let y = 2;
 
-let result = x + y;
+// let result = x + y;
 
-console.log(userAge);
-console.log(typeof result);
+// console.log(userAge);
+// console.log(typeof result);
