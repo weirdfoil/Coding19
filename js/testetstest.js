@@ -41,4 +41,7 @@ console.log(x = y) // = 13
 console.log(x == y); // = true
 console.log(x === y); // = true
 
-let x = ''
+let x = 'hello'
+let y = 'students'
+
+let result = x + " " + y;
