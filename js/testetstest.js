@@ -11,4 +11,4 @@ const userAge = 17;
 
 const userName = "John"
 
-// console.log(userAge);
+console.log(userAge);
