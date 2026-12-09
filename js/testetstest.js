@@ -32,4 +32,4 @@
 let x = '13'
 let y = 13;
 
-console.log
+console.log(typeof x)
