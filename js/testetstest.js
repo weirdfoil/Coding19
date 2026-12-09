@@ -22,9 +22,9 @@
 // // count ++; 
 // // count --;
 
-let count = 5;
+let count = 504;
 
-count+= 239;
+count+= 22339;
 count-+ 2;
 
 console.log(count);
