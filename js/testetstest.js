@@ -54,4 +54,4 @@
 
 const conf = confirm("Are you sure about this?")
 
-console.log{}
+console.log(conf)
