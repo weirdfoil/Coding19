@@ -17,4 +17,4 @@ let y = 2;
 let result = x + y;
 
 console.log(userAge);
-console.log(typeof);
+console.log(typeof result);
