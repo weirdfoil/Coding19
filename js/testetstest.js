@@ -4,4 +4,4 @@
 // let
 // const
 
-var userAge = 
+var userAge = 3
