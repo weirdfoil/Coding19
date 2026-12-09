@@ -9,4 +9,6 @@
 
 const userAge = 3;
 
+const
+
 console.log(userAge);
