@@ -1,0 +1,5 @@
+// variables
+
+// var
+// let
+// const
