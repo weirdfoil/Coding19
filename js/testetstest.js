@@ -7,8 +7,8 @@
 // var userAge = 3;
 // var userAge = 19;
 
-const userAge = 3;
+const userAge = 17;
 
-const
+const userName = "John"
 
-console.log(userAge);
+// console.log(userAge);
