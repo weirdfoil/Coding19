@@ -24,4 +24,7 @@
 
 let count = 2;
 
-count+=
+count+= 2;
+count-+ 2;
+
+console.log(count);
