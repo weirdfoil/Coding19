@@ -50,4 +50,4 @@
 
 // alert('HELLLOOO');
 
-con
+const userName = prompt('...Hey, what's your name...?')
