@@ -35,5 +35,6 @@ let y = 13;
 console.log(typeof x)
 console.log(typeof y)
 
-console.log(x == y);
+console.log(x = y)
+console.log(x == y); // = true
 console.log(x === y);
