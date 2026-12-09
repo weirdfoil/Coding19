@@ -28,3 +28,8 @@
 // count-+ 2;
 
 // console.log(count);
+
+let x = '13'
+let y = 13;
+
+console.log
