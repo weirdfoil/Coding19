@@ -52,6 +52,6 @@
 
 const userName = prompt('...Hey, what is your name...?')
 
-const conf = confirm("Are you sure about this?")
+// const conf = confirm("Are you sure about this?")
 
-console.log(conf)
+console.log(userName)
