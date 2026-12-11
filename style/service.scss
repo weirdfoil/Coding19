@@ -1,24 +1,35 @@
 @use 'variables' as *;
 @use 'navbar';
 
+@font-face {
+  font-family: 'Gloock';
+  src: url('../fonts/Gloock-Regular.ttf');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*-------------------------------------------------*/
+
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  font-family: 'Gloock', Georgia, serif;
+  font-family: $font-serif;
 }
 
 body {
-  font-family: $font-family-1;
   color: $color-1;
-  background-color: $background-color-1;
-  line-height: 1.5;
+  background: $background-color-1;
   overflow-x: hidden;
 }
 
-img {
-  max-width: 100%;
+.container {
+  width: min(100% - 48px, 1200px);
+  margin-inline: auto;
 }
+
+/*-------------------------------------------------*/
 
 .hero-section {
   background-color: $background-color-3;
