@@ -474,9 +474,6 @@ img {
   text-underline-offset: 4px;
 }
 
-/*------------------------------------------
-  TABLET
-------------------------------------------*/
 @media (max-width: 900px) {
   .final-cta {
     min-height: 450px;
