@@ -1,26 +1,12 @@
 @use 'variables' as *;
 
-$font-family-1: Verdana, Geneva, Tahoma, sans-serif;
-$font-family-2: Verdana, sans-serif;
-
-$color-1: black;
-$color-2: white;
-$color-3: #24C981;
-$color-4: #111111;
-$color-5: #333333;
-$color-6: white;
-
-$background-color-1: white;
-$background-color-2: black;
-$background-color-3: #24C981;
-$background-color-4: #F8EEE8;
-$background-color-5: #FCF9F7;
-$background-color-6: #FFFFFF;
-$background-color-7: #5483FA;
-$background-color-8: #080808;
-
-$border-color-1: black;
-$border-color-2: #24C981;
+@font-face {
+  font-family: 'Gloock';
+  src: url('../fonts/Gloock-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
 /*-------------------------------------------------*/
 
