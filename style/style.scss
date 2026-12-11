@@ -863,7 +863,7 @@ img {
   }
 
   .cta-content {
-    order: 2; // Moves text below image on mobile (remove if text should stay on top)
+    order: 2; 
     padding: 50px 24px 60px;
 
     h2 {
@@ -877,7 +877,6 @@ img {
   }
 
   .cta-image {
-    order: 1; // Moves image to top on mobile
     min-height: auto;
     max-height: 380px;
 

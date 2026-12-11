@@ -744,7 +744,6 @@ img {
 }
 
 .cta-image {
-  order: 1;
   min-height: auto;
   max-height: 380px;
 }
