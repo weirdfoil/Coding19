@@ -31,13 +31,15 @@ img {
 /*-------------------------------------------------*/
 .dark {
   display: inline-block;
-  background: black;
+  background: #080808;
   color: white;
   text-decoration: none;
-  font-weight: 500;
-  padding: 13px 25px;
+  font-size: 0.8rem;
+  padding: 12px 25px;
   border-radius: 999px;
-  transition: 0.2s ease;
+  padding: 11px 26px;
+  border-radius: 0 999px 999px 0;
+  transition: opacity 0.2s ease;
 }
 .dark:hover {
   opacity: 0.8;
