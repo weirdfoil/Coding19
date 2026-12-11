@@ -65,7 +65,7 @@ img {
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: #24C981;
+  background: transparent;
   padding: 15px 5%;
   width: 100%;
   margin: 0 auto;
