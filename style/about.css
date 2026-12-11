@@ -317,21 +317,16 @@ body {
   display: block;
 }
 
-.carousel-control-next.peek-next {
-  width: 36px;
-  height: 36px;
-  opacity: 1;
-  background: #FFFFFF;
-  color: #000000;
-  border-radius: 50%;
-  right: 22px;
-  top: 50%;
-  transform: translateY(-50%);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+.peek .carousel {
+  max-width: 600px;
+  margin: 0 auto;
 }
-.carousel-control-next.peek-next:hover {
-  background: #F5F5F5;
-  color: #000000;
+.peek .carousel-item img {
+  height: 380px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
 }
 
 /* FOOTER */
