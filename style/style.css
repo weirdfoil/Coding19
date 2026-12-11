@@ -785,4 +785,12 @@ img {
   }
 }
 /* animacia exlame ise mezinebsa .*/
-@keyframes {}/*# sourceMappingURL=style.css.map */
+@keyframes arrive {
+  from {
+    transform: rotate(0deg);
+    opacity: 0;
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}/*# sourceMappingURL=style.css.map */

@@ -927,7 +927,13 @@ img {
 
 /* animacia exlame ise mezinebsa .*/
 
-@keyframes{
+@keyframes arrive {
+  from {
+    transform: rotate(0deg);
+    opacity: 0;
+  }
 
-  from
+  to {
+    transform: rotate(360deg);
+  }
 }
