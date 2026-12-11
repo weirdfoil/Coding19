@@ -167,6 +167,7 @@ img {
     font-size: 0.95rem;
     max-width: 360px;
     margin-bottom: 28px;
+    animation: slide-up 0.6s ease-out;
   }
 }
 
@@ -265,7 +266,7 @@ img {
     font-size: 0.95rem;
     margin-bottom: 28px;
     max-width: 450px;
-    animation: slide-up 0.9s ease-out;
+    animation: slide-up 0.8s ease-out;
   }
 }
 
