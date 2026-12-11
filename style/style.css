@@ -493,9 +493,6 @@ img {
     padding: 65px 5%;
   }
 }
-/*------------------------------------------
-  MOBILE
-------------------------------------------*/
 @media (max-width: 600px) {
   .final-cta {
     grid-template-columns: 1fr;
