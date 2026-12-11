@@ -43,7 +43,6 @@
   }
 }
 
-// 2. Contact Section
 .contact-section {
   background-color: #F8EEE8; 
   padding: 75px 24px 100px;
@@ -80,7 +79,6 @@
   }
 }
 
-// Bottom 2-Column Form & Image Split
 .contact-main-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -138,7 +136,7 @@
 
   .form-actions {
     display: flex;
-    justify-content: flex-end; // Aligns the button to the right edge of the form
+    justify-content: flex-end;
     margin-top: 8px;
   }
 
@@ -149,7 +147,7 @@
     font-size: 0.85rem;
     padding: 11px 38px;
     border: none;
-    border-radius: 999px; // Full pill shape
+    border-radius: 999px;
     cursor: pointer;
     transition: opacity 0.2s;
 
