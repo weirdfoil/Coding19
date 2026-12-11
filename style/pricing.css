@@ -198,6 +198,7 @@
   padding: 22px 16px;
   border-bottom: 1px solid #d5cbc4;
   color: #222222;
+  animation: fade-in 1s ease-out;
 }
 .pricing-table .service-name {
   font-family: "Gloock", Georgia, serif;
