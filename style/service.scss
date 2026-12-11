@@ -392,9 +392,7 @@ img {
   line-height: 1.6;
 }
 
-.footer-social,
-.footer-navigation,
-.footer-legal {
+.footer-social, .footer-navigation, .footer-legal {
   display: flex;
   flex-direction: column;
   gap: 3px;
@@ -412,6 +410,7 @@ img {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+
 .menu-toggle {
   display: none;
   background: transparent;
