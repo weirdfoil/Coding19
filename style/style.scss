@@ -177,6 +177,70 @@ img {
   }
 }
 
+.rotating-star {
+  position: absolute;
+  top: 25px;
+  right: 35px;
+
+  width: 65px;
+  height: 65px;
+
+  background: black;
+
+  clip-path: polygon(
+    50% 0%,
+    56.8% 28.6%,
+    79.4% 9.5%,
+    67.8% 37.1%,
+    97.6% 34.5%,
+    72% 50%,
+    97.6% 65.5%,
+    67.8% 62.9%,
+    79.4% 90.5%,
+    56.8% 71.4%,
+    50% 100%,
+    43.2% 71.4%,
+    20.6% 90.5%,
+    32.2% 62.9%,
+    2.4% 65.5%,
+    28% 50%,
+    2.4% 34.5%,
+    32.2% 37.1%,
+    20.6% 9.5%,
+    43.2% 28.6%
+  );
+
+  animation: spin-star 12s linear infinite;
+
+  z-index: 5;
+  pointer-events: none;
+}
+
+@keyframes spin-star {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .rotating-star {
+    width: 42px;
+    height: 42px;
+    top: 15px;
+    right: 75px;
+  }
+
+}
+
+
 /*-------------------------------------------------*/
 
 .social {
