@@ -1,32 +1,178 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: transparent;
+  padding: 15px 5%;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.logo img {
+  height: 55px;
+  width: auto;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  font-size: 0.85rem;
+}
+.nav-links a {
+  color: black;
+  text-decoration: none;
+}
+.nav-links a:hover {
+  text-decoration: underline;
+}
+.nav-links .active {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.nav-links .appointment {
+  border: 1px solid black;
+  padding: 10px 15px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+/* Tablet breakpoint so all pages match at <= 1024px */
+@media (max-width: 1024px) {
+  .nav-links {
+    gap: 18px;
+  }
+}
+/* Mobile navigation */
+@media (max-width: 768px) {
+  .navbar {
+    position: relative;
+    z-index: 300;
+    min-height: 85px;
+  }
+  .menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    padding: 0;
+    font-size: 1.7rem;
+    line-height: 1;
+    color: black;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    z-index: 301;
+    transition: transform 0.2s ease;
+  }
+  .menu-toggle:focus-visible {
+    outline: 2px solid black;
+    outline-offset: 4px;
+  }
+  .nav-links {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    background-color: #24C981;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 0;
+    padding: 90px 20px 40px;
+    z-index: 200;
+  }
+  .nav-links.show {
+    display: flex;
+  }
+  .nav-links a {
+    font-family: Georgia, serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: black;
+    text-decoration: none;
+    padding: 7px 15px;
+  }
+  .nav-links a:focus-visible {
+    outline: 2px solid black;
+    outline-offset: 4px;
+  }
+  .nav-links .active {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .nav-links .appointment {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 0.7rem;
+    font-weight: 400;
+    border: 1px solid black;
+    border-radius: 999px;
+    padding: 7px 15px;
+    margin-top: 17px;
+  }
+}
+@font-face {
+  font-family: "Gloock";
+  src: url("../fonts/Gloock-Regular.ttf");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+/*-------------------------------------------------*/
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
+  font-family: "Gloock", Georgia, serif;
 }
 
 body {
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
-  color: #080808;
-  background: #FFFFFF;
-  line-height: 1.5;
+  color: black;
+  background: white;
   overflow-x: hidden;
 }
 
-img {
-  display: block;
-  max-width: 100%;
+.container {
+  width: min(100% - 48px, 1200px);
+  margin-inline: auto;
 }
 
+/*-------------------------------------------------*/
+.hero-section {
+  background-color: #24C981;
+  padding: 24px 5% 0;
+  position: relative;
+}
+
+@media (max-width: 1024px) {
+  .hero-section {
+    padding-inline: 4%;
+  }
+}
+@media (max-width: 380px) {
+  .hero-section {
+    padding-inline: 16px;
+  }
+}
 .about-hero {
-  background: #F8BBD5;
+  background: #FFBFDB;
   min-height: 535px;
   padding: 20px 5% 75px;
 }
 
+/*-------------------------------------------------*/
 .navbar {
   max-width: 1020px;
   margin: 0 auto;
@@ -49,7 +195,7 @@ img {
   font-size: 0.85rem;
 }
 .nav-links a {
-  color: #080808;
+  color: black;
   text-decoration: none;
 }
 .nav-links .active {
@@ -57,10 +203,10 @@ img {
   text-underline-offset: 4px;
 }
 .nav-links .appointment {
-  border: 1px solid #080808;
-  border-radius: 6px;
-  padding: 8px 17px;
-  transition: background 0.2s ease;
+  border: 1px solid black;
+  padding: 10px 15px;
+  border-radius: 60px;
+  font-weight: 500;
 }
 .nav-links .appointment:hover {
   background: rgba(255, 255, 255, 0.3);
@@ -70,7 +216,7 @@ img {
   display: none;
   border: none;
   background: transparent;
-  color: #080808;
+  color: black;
   font-size: 27px;
   cursor: pointer;
   padding: 8px;
@@ -89,7 +235,7 @@ img {
   margin: 0 auto 12px;
 }
 .hero-content h1 {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
   font-size: clamp(48px, 5vw, 72px);
   font-weight: 700;
   line-height: 1.05;
@@ -101,9 +247,10 @@ img {
   line-height: 1.5;
   max-width: 380px;
   margin: 0 auto;
-  color: #444444;
+  color: #333333;
 }
 
+/*-------------------------------------------------*/
 .about-introduction {
   max-width: 1020px;
   margin: 0 auto;
@@ -119,7 +266,7 @@ img {
   justify-content: space-between;
 }
 .about-content h2 {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: "Gloock", Georgia, serif;
   font-size: clamp(32px, 3vw, 44px);
   line-height: 1.15;
   letter-spacing: -1px;
@@ -132,7 +279,7 @@ img {
 .about-description p {
   font-size: 0.75rem;
   line-height: 1.55;
-  color: #444444;
+  color: #333333;
 }
 
 .about-image {
@@ -150,6 +297,7 @@ img {
      object-position: center;
 }
 
+/*-------------------------------------------------*/
 @media (max-width: 1024px) {
   .about-hero {
     padding-inline: 4%;
@@ -165,6 +313,7 @@ img {
     min-height: 450px;
   }
 }
+/*-------------------------------------------------*/
 @media (max-width: 768px) {
   .about-hero {
     min-height: auto;
@@ -186,6 +335,7 @@ img {
     width: 45px;
     height: 45px;
   }
+  /*-------------------------------------------------*/
   .nav-links {
     display: none;
     position: fixed;
@@ -202,7 +352,7 @@ img {
     z-index: 200;
   }
   .nav-links a {
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: "Gloock", Georgia, serif;
     font-size: 1.1rem;
     font-weight: 600;
     padding: 7px 15px;
@@ -225,6 +375,7 @@ img {
   .nav-links .appointment {
     display: inline-block;
   }
+  /*-------------------------------------------------*/
   .hero-content {
     margin-top: 50px;
   }
@@ -243,6 +394,7 @@ img {
     font-size: 0.8rem;
     max-width: 300px;
   }
+  /*-------------------------------------------------*/
   .about-introduction {
     grid-template-columns: 1fr;
     padding: 0;
@@ -273,6 +425,7 @@ img {
        object-fit: cover;
   }
 }
+/*-------------------------------------------------*/
 @media (max-width: 380px) {
   .about-hero {
     padding-inline: 16px;
@@ -286,15 +439,5 @@ img {
   }
   .about-content h2 {
     font-size: 30px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
   }
 }/*# sourceMappingURL=about.css.map */
