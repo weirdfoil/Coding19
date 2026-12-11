@@ -723,17 +723,10 @@ img {
     margin-bottom: 14px;
   }
   .split-right p {
-    font-family: "Manrope", sans-serif;
     font-size: 0.8rem;
     color: black;
     max-width: 340px;
     margin-bottom: 18px;
-  }
-  .split-right .pill {
-    font-size: 0.8rem;
-    font-weight: 500;
-    padding: 11px 26px;
-    border-radius: 0 999px 999px 0;
   }
   /*-------------------------------------------------*/
   .comments-hi {
