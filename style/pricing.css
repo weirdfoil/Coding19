@@ -135,6 +135,7 @@
   font-family: Gloock;
 }
 
+/*-------------------------------------------------*/
 .pricing-hero-section {
   background-color: #24C981;
   padding: 24px 5% 0;
@@ -155,7 +156,7 @@
   font-size: 0.9rem;
   max-width: 420px;
   margin: 0 auto;
-  line-height: 1.5;
+  animation: slide-up 0.6s ease-out;
 }
 
 .pricing-section {
@@ -167,8 +168,10 @@
   font-weight: 400;
   font-size: clamp(28px, 3.5vw, 42px);
   margin-bottom: 40px;
+  animation: slide-up 0.6s ease-out;
 }
 
+/*-------------------------------------------------*/
 .table-wrapper {
   width: 100%;
   overflow-x: auto;
@@ -211,6 +214,7 @@
   background-color: rgba(255, 255, 255, 0.5);
 }
 
+/*-------------------------------------------------*/
 .footer {
   display: grid;
   grid-template-columns: 1.1fr 1.3fr 1fr 0.9fr 1fr;
