@@ -1334,13 +1334,13 @@ img {
        height: 380px;
       }
 }
-.cta-content {
+  .cta-content {
 order: 2;
 padding: 50px 24px 60px;
 h2 {
 font-size: clamp(32px, 8vw, 44px);
 margin: 16px 0 28px;
-}
+
 }
 .footer {
 grid-template-columns: 1fr;
@@ -1349,29 +1349,5 @@ padding: 60px 6%;
 }
 .footer-contact p {
 margin-bottom: 20px;
-}
-}
-/-------------------------------------------------/
-@media (max-width: 380px) {
-.hero-section {
-padding-inline: 16px;
-}
-.hero-content h1 {
-font-size: 32px;
-}
-.about-text {
-padding-inline: 20px;
-}
-.nicewords h2,
-.comments-hi h2 {
-font-size: 28px;
-}
-.cards {
-padding-inline: 20px;
-}
-.dark,
-.pill {
-font-size: 0.82rem;
-padding: 12px 20px;
 }
 }
