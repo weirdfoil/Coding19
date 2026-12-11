@@ -209,4 +209,45 @@
 }
 .pricing-table tbody tr:hover {
   background-color: rgba(255, 255, 255, 0.5);
+}
+
+.footer {
+  display: grid;
+  grid-template-columns: 1.1fr 1.3fr 1fr 0.9fr 1fr;
+  gap: 30px;
+  padding: 90px 5%;
+  background: white;
+  align-items: start;
+  font-family: Verdana, sans-serif;
+  font-size: 0.95rem;
+}
+
+.footer-logo img {
+  width: 150px;
+  height: auto;
+  display: block;
+}
+
+.footer-contact p {
+  margin-bottom: 42px;
+  line-height: 1.6;
+}
+
+.footer-social, .footer-navigation, .footer-legal {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.footer-social a, .footer-navigation a, .footer-legal a {
+  color: black;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+.footer-social a:hover, .footer-navigation a:hover, .footer-legal a:hover {
+  opacity: 0.55;
+}
+
+.footer-navigation .active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }/*# sourceMappingURL=pricing.css.map */
