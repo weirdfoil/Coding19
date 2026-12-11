@@ -209,18 +209,17 @@ body {
 
 .peek {
   .carousel {
-    max-width: 600px;
+    max-width: 900px;
     margin: 0 auto;  
   }
 
   .carousel-item img {
-    height: 380px; 
+    height: 580px; 
     object-fit: cover; 
     object-position: center;
   }
 }
 
-/* FOOTER */
 .footer {
   display: grid;
   grid-template-columns: 1.1fr 1.3fr 1fr 0.9fr 1fr;
@@ -301,5 +300,18 @@ body {
     grid-template-columns: 1fr;
     gap: 32px;
     padding: 60px 6%;
+  }
+}
+
+
+
+@keyframes slide-up {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
   }
 }
