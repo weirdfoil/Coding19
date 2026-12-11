@@ -194,9 +194,6 @@ img {
   text-decoration: none;
   transition: transform 0.2s;
 }
-.social a:hover {
-  transform: translateY(-3px);
-}
 
 /*-------------------------------------------------*/
 .about-section {
