@@ -45,6 +45,7 @@
 
 span{
     color: red;
+    user-select: none;
 }
 
 .contact-section {
@@ -269,5 +270,16 @@ span{
   .active {
     text-decoration: underline;
     text-underline-offset: 4px;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
   }
 }
