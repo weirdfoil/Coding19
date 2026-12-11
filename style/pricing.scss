@@ -148,3 +148,65 @@
     text-underline-offset: 4px;
   }
 }
+
+@media (max-width: 768px) {
+  // 1. Hero
+  .pricing-hero-section {
+    padding-inline: 16px;
+  }
+
+  .pricing-hero {
+    padding: 45px 12px 60px;
+
+    h1 {
+      font-size: clamp(32px, 9vw, 44px);
+    }
+
+    p {
+      font-size: 0.85rem;
+      max-width: 320px;
+    }
+  }
+
+  // 2. Pricing Section & Scrollable Table
+  .pricing-section {
+    padding: 50px 16px 75px;
+
+    h2 {
+      font-size: clamp(26px, 7vw, 34px);
+      margin-bottom: 24px;
+    }
+  }
+
+  .table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch; // Smooth finger scrolling on iOS
+    border-radius: 10px;
+  }
+
+  .pricing-table {
+    min-width: 540px; // Prevents columns from squishing too tightly
+
+    th {
+      font-size: 1rem;
+      padding: 14px 12px;
+    }
+
+    td {
+      font-size: 0.82rem;
+      padding: 16px 12px;
+    }
+  }
+
+  // 3. Footer (So it doesn't stretch the mobile screen width!)
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 60px 6%;
+  }
+
+  .footer-contact p {
+    margin-bottom: 20px;
+  }
+}
