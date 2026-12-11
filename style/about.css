@@ -181,6 +181,7 @@ body {
   max-width: 440px;
   margin: 0 auto;
   color: black;
+  animation: slide-up 0.6s ease-out;
 }
 
 .antroduction {
@@ -202,6 +203,7 @@ body {
   font-size: clamp(32px, 3.4vw, 44px);
   line-height: 1.1;
   color: black;
+  animation: slide-up 0.6s ease-out;
 }
 .acontent .description p {
   font-family: Verdana, sans-serif;
@@ -210,6 +212,7 @@ body {
   max-width: 430px;
   margin: 0;
   color: black;
+  animation: slide-up 0.6s ease-out;
 }
 
 .about-image {
