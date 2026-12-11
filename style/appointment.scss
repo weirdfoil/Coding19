@@ -13,13 +13,11 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    
+    font-family: Gloock;
 }
 
-
-// 1. Blue Hero
 .contact-hero-section {
-  background-color: #5682F8; // Matches the periwinkle blue in your reference
+  background-color: #5682F8;
   padding: 24px 5% 0;
   color: #111111;
 }
@@ -37,7 +35,7 @@
   }
 
   p {
-    font-family: $font-family-1; // Clean sans-serif for the subtitle
+    font-family: $font-family-1;
     font-size: 0.9rem;
     max-width: 380px;
     margin: 0 auto;
@@ -47,11 +45,10 @@
 
 // 2. Contact Section
 .contact-section {
-  background-color: #F8EEE8; // Matches your warm cream body background
+  background-color: #F8EEE8; 
   padding: 75px 24px 100px;
 }
 
-// Top 4-Column Bar
 .contact-info-grid {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1.2fr 1fr;
