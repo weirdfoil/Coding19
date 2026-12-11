@@ -18,6 +18,10 @@
   font-family: $font-serif;
 }
 
+html{
+  scroll-behaviorsmooth
+}
+
 body {
   color: $color-1;
   background: $background-color-1;
