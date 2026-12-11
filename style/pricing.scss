@@ -17,7 +17,7 @@
 }
 
 .pricing-hero-section {
-  background-color: #24C981; // Matches your brand green
+  background-color: #24C981;
   padding: 24px 5% 0;
 }
 
@@ -53,7 +53,6 @@
   }
 }
 
-// Allows horizontal scrolling on small mobile screens
 .table-wrapper {
   width: 100%;
   overflow-x: auto;
@@ -63,7 +62,7 @@
   width: 100%;
   border-collapse: collapse;
   text-align: left;
-  min-width: 600px; // Keeps columns readable when scrolling on mobile
+  min-width: 600px;
 
   th {
     font-family: 'Gloock', Georgia, serif;
@@ -149,8 +148,9 @@
   }
 }
 
+  /*-------------------------------------------------*/
+
 @media (max-width: 768px) {
-  // 1. Hero
   .pricing-hero-section {
     padding-inline: 16px;
   }
@@ -205,5 +205,18 @@
 
   .footer-contact p {
     margin-bottom: 20px;
+  }
+}
+
+  /*-------------------------------------------------*/
+
+@keyframes slide-up {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
   }
 }

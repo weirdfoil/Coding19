@@ -252,6 +252,7 @@
   text-underline-offset: 4px;
 }
 
+/*-------------------------------------------------*/
 @media (max-width: 768px) {
   .pricing-hero-section {
     padding-inline: 16px;
@@ -296,5 +297,15 @@
   }
   .footer-contact p {
     margin-bottom: 20px;
+  }
+}
+/*-------------------------------------------------*/
+@keyframes slide-up {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
   }
 }/*# sourceMappingURL=pricing.css.map */
