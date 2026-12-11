@@ -1,3 +1,14 @@
+@use 'variables' as *;
+@use 'navbar';
+
+@font-face {
+  font-family: 'Gloock';
+  src: url('../fonts/Gloock-Regular.ttf');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 * {
   margin: 0;
   padding: 0;
