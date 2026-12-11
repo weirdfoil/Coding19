@@ -927,10 +927,9 @@ img {
 
 /* animacia exlame ise mezinebsa .*/
 
-@keyframes arrive {
+@keyframes spin-star {
   from {
-    transform:translateY(-10);
-    opacity: 0;
+    transform: rotate(0deg);
   }
 
   to {
