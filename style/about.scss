@@ -9,8 +9,6 @@
   font-display: swap;
 }
 
-/*-------------------------------------------------*/
-
 * {
   margin: 0;
   padding: 0;
@@ -29,199 +27,218 @@ body {
   margin-inline: auto;
 }
 
-/*-------------------------------------------------*/
+/* Keep navbar identical even with Bootstrap loaded */
+.navbar {
+  padding: 15px 5%;
+}
 
+/* 1. HERO SECTION */
 .hero-section {
-  background-color: $background-color-3;
+  background-color: #FFCCE1;
   padding: 24px 5% 0;
   position: relative;
 }
 
-@media (max-width: 1024px) {
-  .hero-section {
-    padding-inline: 4%;
-  }
-}
-
-@media (max-width: 380px) {
-  .hero-section {
-    padding-inline: 16px;
-  }
-}
-
-.about-hero {
-  background: #FFBFDB;
-  min-height: 535px;
-  padding: 20px 5% 75px;
-}
-
-/*-------------------------------------------------*/
-
-.navbar {
-  max-width: 1020px;
-  margin: 0 auto;
-
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-
-  position: relative;
-  z-index: 300;
-}
-
-.logo img {
-  width: auto;
-  height: 55px;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 28px;
-
-  font-size: 0.85rem;
-
-  a {
-    color: black;
-    text-decoration: none;
-  }
-
-  .active {
-    text-decoration: underline;
-    text-underline-offset: 4px;
-  }
-
-}
-
-.menu-toggle {
-  display: none;
-
-  border: none;
-  background: transparent;
-  color: black;
-
-  font-size: 27px;
-  cursor: pointer;
-  padding: 8px;
-}
-
 .hero-content {
   text-align: center;
-  max-width: 750px;
+  padding: 60px 20px 100px;
 
-  margin: 45px auto 0;
-
-  .cat-icon{
-    width: 75px;
-    height: 75px;
-    object-fit: contain;
-
-    margin: 0 auto 12px;
+  .cat-icon {
+    width: 64px;
+    height: auto;
+    display: block;
+    margin: 0 auto 18px;
   }
 
   h1 {
-    font-family: $font-family-1;
-    font-size: clamp(48px, 5vw, 72px);
-    font-weight: 700;
-    line-height: 1.05;
-    letter-spacing: -2px;
-
-    margin-bottom: 20px;
+    font-family: 'Gloock', Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(38px, 5vw, 62px);
+    line-height: 1.08;
+    margin-bottom: 18px;
+    color: $color-1;
   }
 
   p {
+    font-family: Verdana, sans-serif;
     font-size: 0.85rem;
     line-height: 1.5;
-
-    max-width: 380px;
+    max-width: 440px;
     margin: 0 auto;
-
-    color: $text-muted;
+    color: $color-1;
   }
 }
 
-/*-------------------------------------------------*/
-
-.about-introduction {
-  max-width: 1020px;
-  margin: 0 auto;
-
+/* 2. ANTRODUCTION / PHILOSOPHY SPLIT */
+.antroduction {
   display: grid;
   grid-template-columns: 1fr 1fr;
-
-  align-items: stretch;
+  background: #FFFFFF;
 }
 
-.about-content {
-  padding: 65px 45px 55px 0;
-
+.acontent {
+  padding: 80px 10% 70px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  min-height: 540px;
 
   h2 {
-    font-family: $font-serif;
-    font-size: clamp(32px, 3vw, 44px);
-    line-height: 1.15;
-    letter-spacing: -1px;
-    font-weight: 700;
+    font-family: 'Gloock', Georgia, serif;
+    font-weight: 400;
+    font-size: clamp(32px, 3.4vw, 44px);
+    line-height: 1.1;
+    color: $color-1;
   }
-}
 
-.about-description {
-  max-width: 400px;
-
-  p {
-    font-size: 0.75rem;
-    line-height: 1.55;
-    color: $text-muted;
+  .description p {
+    font-family: Verdana, sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.65;
+    max-width: 430px;
+    margin: 0;
+    color: $color-1;
   }
 }
 
 .about-image {
-  width: 100%;
-  min-height: 500px;
-  overflow: hidden;
+  min-height: 540px;
 
   img {
     width: 100%;
     height: 100%;
-    min-height: 500px;
-
     object-fit: cover;
-    object-position: center;
+    display: block;
   }
 }
 
-/*-------------------------------------------------*/
+/* 3. THE FACES OF FAUNAKIND */
+.faces {
+  background: #F8EEE8;
+  padding: 90px 0 110px;
 
-@media (max-width: 1024px) {
+  h2 {
+    font-family: 'Gloock', Georgia, serif;
+    font-weight: 400;
+    text-align: center;
+    font-size: clamp(32px, 4vw, 48px);
+    margin-bottom: 65px;
+    color: $color-1;
+  }
+}
 
-  .about-hero {
-    padding-inline: 4%;
+.faces-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 44px;
+}
+
+.face-card {
+  .arch-img {
+    width: 100%;
+    aspect-ratio: 1 / 1.08;
+    background: #E8C39E;
+    border-radius: 999px 999px 0 0;
+    overflow: hidden;
+    margin-bottom: 24px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+    }
   }
 
-  .about-introduction {
-    padding-inline: 30px;
+  h3 {
+    font-family: 'Gloock', Georgia, serif;
+    font-weight: 400;
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+    color: $color-1;
   }
 
-  .about-content {
-    padding-right: 30px;
+  p {
+    font-family: Verdana, sans-serif;
+    font-size: 0.82rem;
+    line-height: 1.55;
+    margin: 0;
+    color: $color-1;
+  }
+}
+
+/* 4. A PEEK INSIDE OUR HOME */
+.peek {
+  background: #FFFFFF;
+  padding: 90px 0 110px;
+
+  h2 {
+    font-family: 'Gloock', Georgia, serif;
+    font-weight: 400;
+    text-align: center;
+    font-size: clamp(32px, 4vw, 48px);
+    margin-bottom: 16px;
+    color: $color-1;
   }
 
-  .about-image,
-  .about-image img {
-    min-height: 450px;
+  .peek-desc {
+    font-family: Verdana, sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    text-align: center;
+    max-width: 520px;
+    margin: 0 auto 55px;
+    color: $color-1;
   }
+}
 
-  .footer {
+.peek-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.65fr;
+  gap: 24px;
+}
+
+.peek-photo {
+  border-radius: 14px;
+  overflow: hidden;
+  height: 440px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+}
+
+.carousel-control-next.peek-next {
+  width: 36px;
+  height: 36px;
+  opacity: 1;
+  background: #FFFFFF;
+  color: #000000;
+  border-radius: 50%;
+  right: 22px;
+  top: 50%;
+  transform: translateY(-50%);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
+
+  &:hover {
+    background: #F5F5F5;
+    color: #000000;
+  }
+}
+
+/* FOOTER */
+.footer {
   display: grid;
   grid-template-columns: 1.1fr 1.3fr 1fr 0.9fr 1fr;
   gap: 30px;
-  padding: 90px 5% 40px;
+  padding: 90px 5%;
   background: white;
   align-items: start;
-  font-family: $font-family-1;
+  font-family: Verdana, sans-serif;
   font-size: 0.95rem;
 }
 
@@ -236,9 +253,7 @@ body {
   line-height: 1.6;
 }
 
-.footer-social,
-.footer-navigation,
-.footer-legal {
+.footer-social, .footer-navigation, .footer-legal {
   display: flex;
   flex-direction: column;
   gap: 3px;
@@ -258,215 +273,44 @@ body {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-}
 
-/*-------------------------------------------------*/
-
+/* RESPONSIVE */
 @media (max-width: 768px) {
-
-    .about-hero {
-    min-height: auto;
-    padding: 18px 20px 65px;
-  }
-
-  .navbar {
-    position: relative;
-    z-index: 300;
-  }
-
-  .logo img {
-    height: 45px;
-  }
-
-  .menu-toggle {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    position: relative;
-    z-index: 301;
-
-    width: 45px;
-    height: 45px;
-  }
-
-/*-------------------------------------------------*/
-
-  .nav-links {
+  .hero-content br,
+  .peek-desc br {
     display: none;
-
-    position: fixed;
-    inset: 0;
-
-    width: 100%;
-    height: 100vh;
-    height: 100dvh;
-
-    background: $background-color-3;
-
-    flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;
-
-    gap: 0;
-    padding: 90px 20px 40px;
-
-    z-index: 200;
-
-    a {
-      font-family: $font-serif;
-      font-size: 1.1rem;
-      font-weight: 600;
-
-      padding: 7px 15px;
-    }
-
-    .active {
-      text-decoration: underline;
-    }
-
-    .appointment {
-      font-family: $font-family-1;
-      font-size: 0.7rem;
-      font-weight: 400;
-
-      border: 1px solid black;
-      border-radius: 999px;
-
-      padding: 7px 15px;
-      margin-top: 17px;
-    }
   }
 
-  .nav-links.show {
-    display: flex;
-  }
-
-  .nav-links .appointment {
-    display: inline-block;
-  }
-
-/*-------------------------------------------------*/
-
-  .hero-content {
-    margin-top: 50px;
-
-    .cat-icon {
-      width: 65px;
-      height: 65px;
-      margin-bottom: 18px;
-    }
-
-    h1 {
-      font-size: clamp(37px, 9vw, 52px);
-      line-height: 1.08;
-      letter-spacing: -1px;
-      margin-bottom: 18px;
-    }
-
-    p {
-      font-size: 0.8rem;
-      max-width: 300px;
-    }
-  }
-
-
-/*-------------------------------------------------*/
-
-  .about-introduction {
+  .antroduction {
     grid-template-columns: 1fr;
-    padding: 0;
   }
 
-  .about-content {
-    padding: 55px 25px 40px;
-
-    gap: 45px;
-
-    h2 {
-      font-size: 34px;
-    }
-  }
-
-  .about-description {
-    max-width: 100%;
-
-    p {
-      font-size: 0.85rem;
-      line-height: 1.7;
-    }
+  .acontent {
+    min-height: auto;
+    gap: 24px;
+    padding: 50px 24px;
   }
 
   .about-image {
-    min-height: 0;
-
-    img {
-      width: 100%;
-      height: auto;
-      min-height: 0;
-
-      max-height: 480px;
-      object-fit: cover;
-    }
+    min-height: 360px;
   }
 
-  .final-cta {
+  .faces-grid {
     grid-template-columns: 1fr;
-    min-height: auto;
+    gap: 48px;
   }
 
-  .cta-image {
-    order: 1;
-    min-height: auto;
-    max-height: 380px;
-   
-     img {
-       height: 380px;
-      }
-}
-  .cta-content {
-    order: 2;
-    padding: 50px 24px 60px;
-    
-    h2 {
-    font-size: clamp(32px, 8vw, 44px);
-    margin: 16px 0 28px;
-    }
+  .peek-grid {
+    grid-template-columns: 1fr;
+  }
 
-}
+  .peek-photo {
+    height: 320px;
+  }
+
   .footer {
     grid-template-columns: 1fr;
     gap: 32px;
     padding: 60px 6%;
   }
-
-  .footer-contact p {
-    margin-bottom: 20px;
-  }
-
 }
-
-
-/*-------------------------------------------------*/
-
-@media (max-width: 380px) {
-
-  .about-hero {
-    padding-inline: 16px;
-    padding-bottom: 55px;
-  }
-
-  .hero-content h1 {
-    font-size: 36px;
-  }
-
-  .about-content {
-    padding-inline: 20px;
-
-    h2 {
-      font-size: 30px;
-    }
-  }
-
-}
-
