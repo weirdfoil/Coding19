@@ -325,7 +325,7 @@ img {
   margin-bottom: 16px;
 }
 .faq-text p {
-  font-family: "Manrope", sans-serif;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
   font-size: 0.9rem;
   color: black;
   margin-bottom: 36px;
@@ -431,7 +431,7 @@ img {
     text-underline-offset: 3px;
   }
   .nav-links .appointment {
-    font-family: Verdana, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: 0.7rem;
     font-weight: 400;
     border: 1px solid black;

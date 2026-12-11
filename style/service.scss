@@ -349,7 +349,7 @@ img {
   }
 
   p {
-    font-family: 'Manrope', sans-serif;
+    font-family: $font-family-1;
     font-size: 0.9rem;
     color: $color-1;
     margin-bottom: 36px;
@@ -467,7 +467,7 @@ img {
     }
 
     .appointment {
-      font-family: Verdana, sans-serif;
+      font-family: $font-family-1;
       font-size: 0.7rem;
       font-weight: 400;
       border: 1px solid black;
