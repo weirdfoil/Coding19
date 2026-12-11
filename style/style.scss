@@ -443,10 +443,7 @@ img {
   }
 }
 
-
-/*------------------------------------------
-  FINAL CALL TO ACTION
-------------------------------------------*/
+/*-------------------------------------------------*/
 
 .final-cta {
   display: grid;
@@ -505,10 +502,7 @@ img {
   }
 }
 
-
-/*------------------------------------------
-  FOOTER
-------------------------------------------*/
+/*-------------------------------------------------*/
 
 .footer {
   display: grid;
@@ -534,8 +528,7 @@ img {
   }
 }
 
-.footer-social, .footer-navigation,
-.footer-legal {
+.footer-social, .footer-navigation, .footer-legal {
   display: flex;
   flex-direction: column;
   gap: 3px;
