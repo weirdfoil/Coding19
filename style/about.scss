@@ -1,13 +1,13 @@
-$font-family-1: Verdana, Geneva, Tahoma, sans-serif;
-$font-serif: Georgia, 'Times New Roman', serif;
+@use 'variables' as *;
+@use 'navbar';
 
-$color-black: #080808;
-$color-white: #FFFFFF;
-$color-muted: #444444;
-
-$background-pink: #F8BBD5;
-$background-green: #24C981;
-$background-white: #FFFFFF;
+@font-face {
+  font-family: 'Gloock';
+  src: url('../fonts/Gloock-Regular.ttf');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
 
 /*-------------------------------------------------*/
 
@@ -15,22 +15,39 @@ $background-white: #FFFFFF;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: $font-serif;
 }
 
 body {
-  font-family: $font-family-1;
-  color: $color-black;
-  background: $background-white;
-  line-height: 1.5;
+  color: $color-1;
+  background: $background-color-1;
   overflow-x: hidden;
 }
 
-img {
-  display: block;
-  max-width: 100%;
+.container {
+  width: min(100% - 48px, 1200px);
+  margin-inline: auto;
 }
 
 /*-------------------------------------------------*/
+
+.hero-section {
+  background-color: $background-color-3;
+  padding: 24px 5% 0;
+  position: relative;
+}
+
+@media (max-width: 1024px) {
+  .hero-section {
+    padding-inline: 4%;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-section {
+    padding-inline: 16px;
+  }
+}
 
 .about-hero {
   background: $background-pink;
