@@ -855,6 +855,49 @@ img {
   }
 }
 
+  /*-------------------------------------------------*/
+  .final-cta {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    background: #F8EEE8;
+  }
+
+  .cta-content {
+    order: 2; // Moves text below image on mobile (remove if text should stay on top)
+    padding: 50px 24px 60px;
+
+    h2 {
+      font-size: clamp(32px, 8vw, 44px);
+      margin: 16px 0 28px;
+    }
+  }
+
+  .bunny {
+    font-size: 56px;
+  }
+
+  .cta-image {
+    order: 1; // Moves image to top on mobile
+    min-height: auto;
+    max-height: 380px;
+
+    img {
+      height: 380px;
+      object-fit: cover;
+    }
+  }
+
+  /*-------------------------------------------------*/
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 60px 6%;
+  }
+
+  .footer-contact p {
+    margin-bottom: 20px;
+  }
+
 /*-------------------------------------------------*/
 
 @media (max-width: 380px) {
