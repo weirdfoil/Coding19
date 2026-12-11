@@ -196,7 +196,7 @@ body {
   padding: 90px 5% 40px;
   background: white;
   align-items: start;
-  font-family: $font-sans;
+  font-family: $font-family-1;
   font-size: 0.95rem;
 }
 
@@ -235,16 +235,6 @@ body {
 }
 
 @media (max-width: 768px) {
-  
-
-  .nav-links .appointment a {
-    font-family: $font-family-1;
-    font-size: inherit;
-    font-weight: 400;
-    padding: 0;
-  }
-
-
   .hero {
     padding: 55px 10px 65px;
 
