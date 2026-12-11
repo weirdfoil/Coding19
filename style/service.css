@@ -421,7 +421,6 @@ img {
     z-index: 200;
   }
   .nav-links a {
-    font-family: Georgia, serif;
     font-size: 1.1rem;
     font-weight: 600;
     padding: 7px 15px;
@@ -513,10 +512,5 @@ img {
   }
   .service-desc {
     font-size: 0.82rem;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
   }
 }/*# sourceMappingURL=service.css.map */

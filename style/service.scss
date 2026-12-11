@@ -455,7 +455,6 @@ img {
     z-index: 200;
 
     a {
-      font-family: Georgia, serif;
       font-size: 1.1rem;
       font-weight: 600;
       padding: 7px 15px;
@@ -576,12 +575,4 @@ img {
     font-size: 0.82rem;
   }
 
-}
-
-// ACCESSIBILITY
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
 }
