@@ -185,8 +185,6 @@ img {
   max-width: 100%;
 }
 
-// NAVIGATION
-
 .hero-section {
   background-color: $background-color-2;
   padding: 24px 5% 0;
@@ -249,8 +247,6 @@ img {
   padding: 8px;
 }
 
-// HERO
-
 .hero {
   background-color: $background-color-2;
   text-align: center;
@@ -277,8 +273,6 @@ img {
   margin: 0 auto 12px;
   display: block;
 }
-
-// SERVICES
 
 .services-section {
   padding: 80px 24px 120px;
@@ -333,8 +327,6 @@ img {
   max-width: 440px;
 }
 
-// TABLET
-
 @media (max-width: 1024px) {
 
   .hero-section {
@@ -358,8 +350,6 @@ img {
   }
 
 }
-
-// MOBILE BURGER MENU
 
 .menu-toggle {
   display: none;
@@ -439,7 +429,7 @@ img {
     padding: 0;
   }
 
-  
+
   .hero {
     padding: 55px 10px 65px;
 
