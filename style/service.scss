@@ -331,6 +331,41 @@ body {
     margin-bottom: 20px;
   }
 
+  .faq {
+    padding: 50px 0 65px;
+  }
+
+  .faq-grid {
+    grid-template-columns: 1fr; // Stacks image and text into 1 column
+    gap: 36px;                    // Reduces the 90px desktop gap
+  }
+
+  .faq-image {
+    order: -1; // Moves the image above the "Quick Answers" text
+    
+    img {
+      aspect-ratio: 1 / 0.9; // Matches the slightly wider crop in the mobile mockup
+    }
+  }
+
+  .faq-text {
+    h2 {
+      font-size: clamp(32px, 8vw, 40px);
+      margin-bottom: 32px;
+    }
+
+    h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 0.88rem;
+      line-height: 1.6;
+      margin-bottom: 28px;
+      max-width: 100%;
+    }
+  }
 }
 
 @media (max-width: 380px) {
