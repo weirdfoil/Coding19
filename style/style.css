@@ -749,7 +749,7 @@ img {
   .cards {
     min-height: 220px;
     padding: 38px 25px 25px;
-    animation: slide-up 0.6s ease-out forwards;
+    animation: slide-up 0.6s ease-out;
   }
   .cards blockquote {
     font-size: 1.05rem;
