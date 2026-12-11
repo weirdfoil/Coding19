@@ -101,7 +101,7 @@ span{
     font-weight: 400;
     font-size: 1.35rem;
     margin-bottom: 32px;
-    animation: slide-up 0.6s ease-out;
+    animation: slide-up 0.8s ease-out;
   }
 }
 
@@ -109,7 +109,7 @@ span{
   display: flex;
   flex-direction: column;
   gap: 26px;
-  animation: slide-up 0.6s ease-out;
+  animation: slide-up 0.7s ease-out;
 
   .form-row {
     display: grid;
@@ -161,6 +161,7 @@ span{
     border-radius: 999px;
     cursor: pointer;
     transition: opacity 0.2s;
+    animation: slide-up 0.6s ease-out;
 
     &:hover {
       opacity: 0.85;
@@ -175,6 +176,7 @@ span{
     object-fit: cover;
     border-radius: 14px;
     display: block;
+    animation: slide-up 0.6s ease-out;
   }
 }
 
