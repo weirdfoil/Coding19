@@ -488,6 +488,46 @@ body {
   }
 }
 
+.bottom-btn-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 48px;
+  flex-wrap: wrap; // Stacks cleanly on small mobile screens
+
+  a {
+    font-family: $font-family-1;
+    font-size: 0.85rem;
+    padding: 12px 30px;
+    border-radius: 999px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+
+  .btn-outline {
+    border: 1px solid #151413;
+    color: #151413;
+    background: transparent;
+
+    &:hover {
+      background: #151413;
+      color: #ffffff;
+    }
+  }
+
+  .btn-solid {
+    background: #151413;
+    color: #ffffff;
+    border: 1px solid #151413;
+
+    &:hover {
+      opacity: 0.85;
+    }
+  }
+}
+
+
 /*-------------------------------------------------*/
 
 @media (max-width: 768px) {

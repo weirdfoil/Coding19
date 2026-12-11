@@ -548,6 +548,40 @@ body {
   text-underline-offset: 4px;
 }
 
+.bottom-btn-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin-top: 48px;
+  flex-wrap: wrap;
+}
+.bottom-btn-group a {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 0.85rem;
+  padding: 12px 30px;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+.bottom-btn-group .btn-outline {
+  border: 1px solid #151413;
+  color: #151413;
+  background: transparent;
+}
+.bottom-btn-group .btn-outline:hover {
+  background: #151413;
+  color: #ffffff;
+}
+.bottom-btn-group .btn-solid {
+  background: #151413;
+  color: #ffffff;
+  border: 1px solid #151413;
+}
+.bottom-btn-group .btn-solid:hover {
+  opacity: 0.85;
+}
+
 /*-------------------------------------------------*/
 @media (max-width: 768px) {
   .nav-links .active {
