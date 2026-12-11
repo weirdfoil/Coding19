@@ -552,17 +552,6 @@ body {
 
 /*-------------------------------------------------*/
 @media (max-width: 768px) {
-  .nav-links.show {
-    display: flex;
-  }
-  .nav-links a {
-    font-family: Georgia, serif;
-    font-size: 1.1rem;
-    font-weight: 600;
-    color: black;
-    text-decoration: none;
-    padding: 7px 15px;
-  }
   .nav-links .active {
     text-decoration: underline;
     text-underline-offset: 3px;
