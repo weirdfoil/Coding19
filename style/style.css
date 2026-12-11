@@ -112,16 +112,6 @@ img {
   font-weight: 500;
 }
 
-.menu-toggle {
-  display: none;
-  border: none;
-  background: transparent;
-  color: black;
-  font-size: 1.6rem;
-  cursor: pointer;
-  padding: 8px;
-}
-
 .hero-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
