@@ -45,13 +45,11 @@
   display: none;
 }
 
-/* Tablet breakpoint so all pages match at <= 1024px */
 @media (max-width: 1024px) {
   .nav-links {
     gap: 18px;
   }
 }
-/* Mobile navigation */
 @media (max-width: 768px) {
   .navbar {
     position: relative;
