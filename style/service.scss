@@ -15,7 +15,7 @@ body {
 }
 
 .appointment {
-  border: 1px solid green;
+  border: 1px solid $border-color-1;
   padding: 10px;
   border-radius: 6px;
   text-decoration: none;
@@ -25,7 +25,7 @@ body {
 }
 
 .hero-section {
-  background-color: black;
+  background-color: $background-color-2;
   padding: 1.5rem 4rem 2rem;
   position: relative;
 }
