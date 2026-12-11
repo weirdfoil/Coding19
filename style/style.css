@@ -566,8 +566,8 @@ img {
   .rotating-star {
     width: 42px;
     height: 42px;
-    top: 15px;
-    right: 75px;
+    top: 150px;
+    right: 150px;
   }
   .hero-grid {
     grid-template-columns: 1fr;
