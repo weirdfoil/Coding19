@@ -226,20 +226,6 @@ img {
   }
 }
 
-
-/* Mobile */
-
-@media (max-width: 768px) {
-
-  .rotating-star {
-    width: 42px;
-    height: 42px;
-    top: 15px;
-    right: 75px;
-  }
-
-}
-
 /*-------------------------------------------------*/
 
 .social {
@@ -768,6 +754,13 @@ img {
   .menu-toggle:focus-visible, .nav-links a:focus-visible {
     outline: 2px solid black;
     outline-offset: 4px;
+  }
+
+  .rotating-star {
+    width: 42px;
+    height: 42px;
+    top: 15px;
+    right: 75px;
   }
 
   .hero-grid {
