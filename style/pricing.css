@@ -276,7 +276,6 @@
   .table-wrapper {
     width: 100%;
     overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
     border-radius: 10px;
   }
   .pricing-table {

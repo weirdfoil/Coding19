@@ -168,7 +168,6 @@
     }
   }
 
-  // 2. Pricing Section & Scrollable Table
   .pricing-section {
     padding: 50px 16px 75px;
 
@@ -181,12 +180,11 @@
   .table-wrapper {
     width: 100%;
     overflow-x: auto;
-    -webkit-overflow-scrolling: touch; // Smooth finger scrolling on iOS
     border-radius: 10px;
   }
 
   .pricing-table {
-    min-width: 540px; // Prevents columns from squishing too tightly
+    min-width: 540px;
 
     th {
       font-size: 1rem;
@@ -199,7 +197,6 @@
     }
   }
 
-  // 3. Footer (So it doesn't stretch the mobile screen width!)
   .footer {
     grid-template-columns: 1fr;
     gap: 32px;
