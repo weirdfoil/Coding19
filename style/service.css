@@ -443,7 +443,7 @@ img {
     display: flex;
   }
   .nav-links .appointment a {
-    font-family: Verdana, sans-serif;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
     font-size: inherit;
     font-weight: 400;
     padding: 0;
