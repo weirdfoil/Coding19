@@ -6,6 +6,7 @@ $color-2: white;
 $color-3: #24C981;
 $color-4: #111111;
 $color-5: #333333;
+$color-6: white;
 
 $background-color-1: white;
 $background-color-2: black;
@@ -584,15 +585,6 @@ img {
 
 }
 
-@media (max-width: 380px) {
-
-  .footer {
-    grid-template-columns: 1fr;
-    gap: 25px;
-  }
-
-}
-
 /*-------------------------------------------------*/
 
 @media (max-width: 1024px) {
@@ -895,6 +887,12 @@ img {
     font-size: 0.82rem;
     padding: 12px 20px;
   }
+
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
 }
 
 /*-------------------------------------------------*/
