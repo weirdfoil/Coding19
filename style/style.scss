@@ -1327,12 +1327,12 @@ img {
 
   .cta-image {
     order: 1;
-Use code with caution.
-min-height: auto;
-max-height: 380px;
-img {
-height: 380px;
-}
+    min-height: auto;
+    max-height: 380px;
+   
+     img {
+       height: 380px;
+      }
 }
 .cta-content {
 order: 2;
