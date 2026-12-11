@@ -138,7 +138,7 @@
 
 body {
   color: black;
-  background: white;
+  background: #F8EEE8;
   overflow-x: hidden;
 }
 
@@ -169,6 +169,7 @@ body {
   color: black;
   max-width: 420px;
   margin: 0 auto;
+  animation: slide-up 0.6s ease-out;
 }
 
 .dog-icon {
@@ -190,6 +191,7 @@ body {
   line-height: 1.12;
   letter-spacing: -0.02em;
   margin-bottom: 64px;
+  animation: slide-up 0.6s ease-out;
 }
 
 .container {
@@ -199,6 +201,7 @@ body {
 
 .services-list {
   width: 100%;
+  animation: slide-up 0.6s ease-out;
 }
 
 .the-thing {
