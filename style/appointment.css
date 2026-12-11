@@ -135,6 +135,12 @@
   font-family: Gloock;
 }
 
+body {
+  color: black;
+  background: #F8EEE8;
+  overflow-x: hidden;
+}
+
 .contact-hero-section {
   background-color: #5682F8;
   padding: 24px 5% 0;
