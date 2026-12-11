@@ -415,13 +415,15 @@ img {
 
 .cta-button {
   display: inline-block;
-  background: black;
+  background: #080808;
   color: white;
   text-decoration: none;
-  padding: 12px 28px;
+  font-size: 0.8rem;
+  padding: 12px 25px;
   border-radius: 999px;
-  font-size: 0.95rem;
-  transition: 0.2s ease;
+  padding: 11px 26px;
+  border-radius: 0 999px 999px 0;
+  transition: opacity 0.2s ease;
 }
 .cta-button:hover {
   background: #333;
