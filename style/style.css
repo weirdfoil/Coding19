@@ -51,6 +51,8 @@ img {
   font-size: 0.8rem;
   padding: 12px 25px;
   border-radius: 999px;
+  padding: 11px 26px;
+  border-radius: 0 999px 999px 0;
   transition: opacity 0.2s ease;
 }
 .pill:hover {
