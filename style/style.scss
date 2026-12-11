@@ -418,6 +418,7 @@ img {
   flex-direction: column;
   justify-content: space-between;
   min-height: 290px;
+  animation: slide-up 0.6s ease-out;
 
   blockquote {
     font-size: 1.15rem;
