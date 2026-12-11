@@ -128,6 +128,11 @@
   font-style: normal;
   font-display: swap;
 }
+* {
+  margin: 0;
+  padding: 0;
+}
+
 .contact-hero-section {
   background-color: #5682F8;
   padding: 24px 5% 0;
