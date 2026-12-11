@@ -719,8 +719,11 @@ img {
   }
 
   .social {
-    justify-content: center;
-    margin-top: 15px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 20px;
+  padding-right: 5%;
   }
 
 /*-------------------------------------------------*/
