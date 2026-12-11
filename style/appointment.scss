@@ -167,7 +167,6 @@
   }
 }
 
-// 3. Mobile & Tablet Responsive Rules
 @media (max-width: 768px) {
   .contact-info-grid {
     grid-template-columns: 1fr;
@@ -182,7 +181,7 @@
 
   .contact-form {
     .form-row {
-      grid-template-columns: 1fr; // Stacks First Name & Last Name on small screens
+      grid-template-columns: 1fr;
     }
 
     .btn-submit {
