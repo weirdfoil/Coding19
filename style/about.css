@@ -202,15 +202,6 @@ body {
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-.nav-links .appointment {
-  border: 1px solid black;
-  padding: 10px 15px;
-  border-radius: 60px;
-  font-weight: 500;
-}
-.nav-links .appointment:hover {
-  background: rgba(255, 255, 255, 0.3);
-}
 
 .menu-toggle {
   display: none;

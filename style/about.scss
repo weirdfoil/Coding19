@@ -91,16 +91,6 @@ body {
     text-underline-offset: 4px;
   }
 
-  .appointment {
-    border: 1px solid $border-color-1;
-    padding: 10px 15px;
-    border-radius: 60px;
-    font-weight: 500;
-
-    &:hover {
-      background: rgba(255, 255, 255, 0.3);
-    }
-  }
 }
 
 .menu-toggle {
