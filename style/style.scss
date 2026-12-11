@@ -85,15 +85,21 @@ img {
   position: relative;
 }
 
+
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  position: relative;
-  z-index: 100;
-  max-width: 1400px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: $background-color-3;
+  padding: 15px 5%;
+  width: 100%;
   margin: 0 auto;
 }
+
 
 .logo img {
   height: 55px;
@@ -181,7 +187,6 @@ img {
   position: absolute;
   top: 25px;
   right: 35px;
-
   width: 65px;
   height: 65px;
 
