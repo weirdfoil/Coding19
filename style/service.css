@@ -434,4 +434,13 @@ body {
   .service-desc {
     font-size: 0.82rem;
   }
+}
+@keyframes slide-up {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+  }
 }/*# sourceMappingURL=service.css.map */
