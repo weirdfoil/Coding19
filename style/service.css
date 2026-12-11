@@ -23,7 +23,7 @@ body {
 }
 
 .hero-section {
-  background-color: black;
+  background-color: #24C981;
   padding: 1.5rem 4rem 2rem;
   position: relative;
 }
@@ -68,7 +68,7 @@ body {
 }
 
 .hero {
-  background-color: black;
+  background-color: #24C981;
   text-align: center;
   padding: 60px 20px 80px;
 }
