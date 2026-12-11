@@ -214,6 +214,51 @@ body {
     min-height: 450px;
   }
 
+  .footer {
+  display: grid;
+  grid-template-columns: 1.1fr 1.3fr 1fr 0.9fr 1fr;
+  gap: 30px;
+  padding: 90px 5% 40px;
+  background: white;
+  align-items: start;
+  font-family: $font-family-1;
+  font-size: 0.95rem;
+}
+
+.footer-logo img {
+  width: 150px;
+  height: auto;
+  display: block;
+}
+
+.footer-contact p {
+  margin-bottom: 42px;
+  line-height: 1.6;
+}
+
+.footer-social,
+.footer-navigation,
+.footer-legal {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+
+  a {
+    color: black;
+    text-decoration: none;
+    transition: opacity 0.2s;
+
+    &:hover {
+      opacity: 0.55;
+    }
+  }
+}
+
+.footer-navigation .active {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 }
 
 /*-------------------------------------------------*/
