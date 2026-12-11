@@ -123,6 +123,15 @@
     margin-top: 17px;
   }
 }
+@keyframes slide-up {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+  }
+}
 @font-face {
   font-family: "Gloock";
   src: url("../fonts/Gloock-Regular.ttf");
@@ -400,14 +409,5 @@ body {
     grid-template-columns: 1fr;
     gap: 32px;
     padding: 60px 6%;
-  }
-}
-@keyframes slide-up {
-  from {
-    transform: translateY(40px);
-    opacity: 0;
-  }
-  to {
-    transform: translateY(0);
   }
 }/*# sourceMappingURL=about.css.map */

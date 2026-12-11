@@ -123,6 +123,15 @@
     margin-top: 17px;
   }
 }
+@keyframes slide-up {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+  }
+}
 @font-face {
   font-family: "Gloock";
   src: url("../fonts/Gloock-Regular.ttf");
@@ -748,13 +757,4 @@ body {
     margin-bottom: 20px;
   }
 }
-/* animacia exlame ise mezinebsa .*/
-@keyframes slide-up {
-  from {
-    transform: translateY(40px);
-    opacity: 0;
-  }
-  to {
-    transform: translateY(0);
-  }
-}/*# sourceMappingURL=style.css.map */
+/* animacia exlame ise mezinebsa .*//*# sourceMappingURL=style.css.map */
