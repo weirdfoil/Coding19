@@ -141,6 +141,13 @@
   padding: 24px 5% 0;
 }
 
+.pet-icon {
+  width: 64px;
+  height: auto;
+  display: block;
+  margin: 0 auto 18px;
+}
+
 .pricing-hero {
   text-align: center;
   padding: 50px 20px 80px;
