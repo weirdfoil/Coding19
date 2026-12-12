@@ -561,7 +561,7 @@ body {
   flex-wrap: wrap;
 }
 .bottom-btn-group a {
-  font-family: "Gloock", Georgia, serif;
+  font-family: Gloock;
   font-size: 0.85rem;
   padding: 12px 30px;
   border-radius: 999px;
