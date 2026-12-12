@@ -498,7 +498,7 @@ body {
   align-items: center;
   gap: 16px;
   margin-top: 48px;
-  flex-wrap: wrap; // Stacks cleanly on small mobile screens
+  flex-wrap: wrap;
 
   a {
     font-family: $font-family-1;
